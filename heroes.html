@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gladiadores de Belathron — Heróis</title>
+<title>Gladiadores de Belathron &mdash; Her&oacute;is</title>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -13,32 +13,1579 @@
   <nav>
     <a href="index.html">Universo</a>
     <a href="rules.html">Regras</a>
-    <a href="heroes.html">Heróis</a>
+    <a href="heroes.html" class="active">Her&oacute;is</a>
     <a href="powers.html">Poderes</a>
+    <a href="decks.html">Decks</a>
     <a href="equipment.html">Equipamentos</a>
     <a href="fog.html">Neblina</a>
-    <a href="reference.html">Referência</a>
+    <a href="reference.html">Refer&ecirc;ncia</a>
   </nav>
 </header>
 
 <main class="section active">
-  <!-- Gallery -->
   <div id="hero-gallery">
-    <h2>Escolha um Herói</h2>
-    <div class="hero-gallery" id="gallery-grid"></div>
+    <h2>Escolha um Her&oacute;i</h2>
+    <div class="hero-gallery" id="gallery-grid">
+        <a class="hero-thumb" href="#page-herco">
+          <img src="herco.jpg" alt="HERCO" loading="lazy">
+          <div class="hero-thumb-label">
+            <div class="hero-thumb-name">HERCO</div>
+            <div class="hero-thumb-sub">O Guerreiro &middot; Galbaraniano</div>
+          </div>
+          <div class="hero-thumb-role role-tank">Tanque</div>
+        </a>
+        <a class="hero-thumb" href="#page-lys">
+          <img src="lys.jpg" alt="LY'S" loading="lazy">
+          <div class="hero-thumb-label">
+            <div class="hero-thumb-name">LY'S</div>
+            <div class="hero-thumb-sub">A Metamorfa &middot; Shvarai</div>
+          </div>
+          <div class="hero-thumb-role role-assassin">Assassina</div>
+        </a>
+        <a class="hero-thumb" href="#page-nepher">
+          <img src="nepher.jpg" alt="NEPHER" loading="lazy">
+          <div class="hero-thumb-label">
+            <div class="hero-thumb-name">NEPHER</div>
+            <div class="hero-thumb-sub">O Sniper &middot; Humano · Federação</div>
+          </div>
+          <div class="hero-thumb-role role-carry">Carry</div>
+        </a>
+        <a class="hero-thumb" href="#page-phira">
+          <img src="phira.jpg" alt="PHIRA" loading="lazy">
+          <div class="hero-thumb-label">
+            <div class="hero-thumb-name">PHIRA</div>
+            <div class="hero-thumb-sub">A Elementalista &middot; Altral</div>
+          </div>
+          <div class="hero-thumb-role role-mage">Mago</div>
+        </a>
+        <a class="hero-thumb" href="#page-trapster">
+          <img src="trapster.jpg" alt="TRAPSTER" loading="lazy">
+          <div class="hero-thumb-label">
+            <div class="hero-thumb-name">TRAPSTER</div>
+            <div class="hero-thumb-sub">Mestre das Armadilhas &middot; Origem Desconhecida</div>
+          </div>
+          <div class="hero-thumb-role role-specialist">Especialista</div>
+        </a>
+        <a class="hero-thumb" href="#page-beast">
+          <img src="beast.jpg" alt="BEAST" loading="lazy">
+          <div class="hero-thumb-label">
+            <div class="hero-thumb-name">BEAST</div>
+            <div class="hero-thumb-sub">A Besta Selvagem &middot; Arpos</div>
+          </div>
+          <div class="hero-thumb-role role-bruiser">Bruiser</div>
+        </a>
+        <a class="hero-thumb" href="#page-mely">
+          <img src="mely.jpg" alt="MELY" loading="lazy">
+          <div class="hero-thumb-label">
+            <div class="hero-thumb-name">MELY</div>
+            <div class="hero-thumb-sub">A Exo-Guerreira &middot; Humana · Dissidência Gaia</div>
+          </div>
+          <div class="hero-thumb-role role-support">Suporte</div>
+        </a>
+        <a class="hero-thumb" href="#page-dowsher">
+          <img src="dowsher.jpg" alt="DOWSHER" loading="lazy">
+          <div class="hero-thumb-label">
+            <div class="hero-thumb-name">DOWSHER</div>
+            <div class="hero-thumb-sub">Príncipe das Sombras &middot; Humano · Federação</div>
+          </div>
+          <div class="hero-thumb-role role-dark">Mago Sombrio</div>
+        </a>
+    </div>
   </div>
 
-  <!-- Individual hero pages (injected by app.js) -->
-  <div id="hero-pages"></div>
+  <div id="hero-pages">
+    <div class="hero-page" id="page-herco">
+      <a class="back-btn" href="#hero-gallery">&larr; Todos os Her&oacute;is</a>
+
+      <div class="hero-banner" style="border-color:#a9322655">
+        <img src="herco.jpg" alt="HERCO">
+        <div class="hero-banner-gradient" style="background:linear-gradient(0deg,rgba(4,6,14,.97) 0%,rgba(4,6,14,.45) 40%,transparent 70%)"></div>
+        <div class="hero-banner-content">
+          <div class="hero-banner-name" style="color:#a93226;text-shadow:0 0 40px #a9322655">HERCO</div>
+          <div class="hero-banner-sub">O Guerreiro &nbsp;&middot;&nbsp; Galbaraniano</div>
+          <div class="hero-banner-badges">
+            <span class="role-badge role-tank">Tanque</span>
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-val" style="color:#e74c3c">9</div>
+          <div class="stat-lbl">Vida</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:75%;background:#e74c3c"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#e67e22">2</div>
+          <div class="stat-lbl">F&iacute;sico</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:40%;background:#e67e22"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#3498db">3</div>
+          <div class="stat-lbl">Armadura</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:60%;background:#3498db"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#9b59b6">0</div>
+          <div class="stat-lbl">Magia</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:0%;background:#9b59b6"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#1abc9c">1</div>
+          <div class="stat-lbl">Resist&ecirc;ncia</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:20%;background:#1abc9c"></div></div>
+        </div>
+      </div>
+
+      <div class="hero-body">
+        <div class="hero-quote">"Não há armadura impenetrável senão a honra."</div>
+        <div class="hero-lore">Campeão da Lâmina-Perfurante de Galbaran. O maior de seu povo. Carrega incontáveis cicatrizes de cada batalha vencida. Luta com honra inabalável e valoriza o combate direto acima de qualquer estratégia. Seu povo, os Galbaranianos, são guerreiros tradicionais mas fracos em política — a Arena de Belathron é seu único caminho para influência galáctica.</div>
+      </div>
+
+      <hr class="divider">
+      <h3 style="color:#a93226">Cartas de A&ccedil;&atilde;o</h3>
+      <p style="color:var(--muted);font-size:.82rem;margin-bottom:12px">        Cartas Padr&atilde;o: 3 c&oacute;pias no baralho.
+        Habilidades desbloqueadas ao subir de n&iacute;vel (1 por n&iacute;vel, a partir do N&iacute;vel 2).
+      </p>
+      <div class="cards-row">
+          <div class="action-card card-physical">
+            <div class="card-header">
+              <span class="card-type">FÍSICO</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#a9322633,#a9322611)">
+              <span class="card-art-icon">⚔️</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Padrão</div>
+              <div class="card-desc">1 ataque físico contra um alvo na área.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Corpo a corpo</span></div>
+          </div>
+          <div class="action-card card-physical">
+            <div class="card-header">
+              <span class="card-type">FÍSICO</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#a9322633,#a9322611)">
+              <span class="card-art-icon">💥</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Ataque Poderoso</div>
+              <div class="card-desc">1 ataque físico +1 dado de ataque. (4x) Crítico: +1 dano adicional.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Corpo a corpo</span><span class="card-tag">+1 Dado</span><span class="card-tag">(4x) Crítico</span></div>
+          </div>
+          <div class="action-card card-passive">
+            <div class="card-header">
+              <span class="card-type">PASSIVO</span>
+              <span class="card-mov">PASSIVO</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#a9322633,#a9322611)">
+              <span class="card-art-icon">🧠</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Tática</div>
+              <div class="card-desc">Permanente: reduz em 1 o dado de defesa dos oponentes ao atacar Herco. Herco ganha +1 de movimento.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Passivo</span><span class="card-tag">Debuff</span><span class="card-tag">Mov+1</span></div>
+          </div>
+          <div class="action-card card-physical">
+            <div class="card-header">
+              <span class="card-type">FÍSICO</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#a9322633,#a9322611)">
+              <span class="card-art-icon">🌀</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Ataque Giratório</div>
+              <div class="card-desc">1 ataque físico contra todos os inimigos presentes na mesma área.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Área</span><span class="card-tag">Corpo a corpo</span></div>
+          </div>
+          <div class="action-card card-buff">
+            <div class="card-header">
+              <span class="card-type">BUFF</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#a9322633,#a9322611)">
+              <span class="card-art-icon">🔥</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Adrenalina</div>
+              <div class="card-desc">Herco ganha +1 Armadura e +2 Resistência por 3 rodadas.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Buff</span><span class="card-tag">3 rodadas</span></div>
+          </div>
+      </div>
+
+      <hr class="divider">
+      <h3 style="color:#a93226">Poderes</h3>
+      <p style="color:var(--muted);font-size:.82rem;margin-bottom:12px">
+        Ganhos com Pontos de Poder (PP) ao subir de n&iacute;vel. M&aacute;ximo 3 poderes simultaneamente.
+      </p>
+      <div class="powers-grid">
+          <div class="power-card pp1">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Postura de Defesa</span>
+              <span class="power-pp">1 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#4a0e0e,#2d0505)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">🛡️</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Passivo</span>
+              <div class="power-desc">PASSIVO — Enquanto Herco não atacar durante seu turno, ganha +2 Armadura temporária até o início do próximo turno.</div>
+            </div>
+          </div>
+          <div class="power-card pp1">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Punho de Honra</span>
+              <span class="power-pp">1 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#6b1a0a,#3d0a05)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">👊</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Ativo</span>
+              <div class="power-desc">ATIVO — 1 ataque físico. Se total de ataque ≥ 4, o alvo perde 1 Armadura até fim do turno (mínimo 0). Mov: 1</div>
+            </div>
+          </div>
+          <div class="power-card pp2">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Grito de Desafio</span>
+              <span class="power-pp">2 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#7d1a1a,#500a0a)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">📣</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Ativo</span>
+              <div class="power-desc">ATIVO — Todos os inimigos na área de Herco devem atacá-lo neste turno. Para cada inimigo que o mirar, Herco ganha +1 Armadura temporária. Mov: 0</div>
+            </div>
+          </div>
+          <div class="power-card pp2">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Cicatrizes de Batalha</span>
+              <span class="power-pp">2 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#5a1505,#350d03)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">⭐</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Passivo</span>
+              <div class="power-desc">PASSIVO — Cada vez que Herco morre e renasce, ganha +1 Físico permanente (máximo +2 acumulado).</div>
+            </div>
+          </div>
+      </div>
+    </div>
+
+    <div class="hero-page" id="page-lys">
+      <a class="back-btn" href="#hero-gallery">&larr; Todos os Her&oacute;is</a>
+
+      <div class="hero-banner" style="border-color:#1f618d55">
+        <img src="lys.jpg" alt="LY'S">
+        <div class="hero-banner-gradient" style="background:linear-gradient(0deg,rgba(4,6,14,.97) 0%,rgba(4,6,14,.45) 40%,transparent 70%)"></div>
+        <div class="hero-banner-content">
+          <div class="hero-banner-name" style="color:#1f618d;text-shadow:0 0 40px #1f618d55">LY'S</div>
+          <div class="hero-banner-sub">A Metamorfa &nbsp;&middot;&nbsp; Shvarai</div>
+          <div class="hero-banner-badges">
+            <span class="role-badge role-assassin">Assassina</span>
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-val" style="color:#e74c3c">8</div>
+          <div class="stat-lbl">Vida</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:66.66666666666666%;background:#e74c3c"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#e67e22">2</div>
+          <div class="stat-lbl">F&iacute;sico</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:40%;background:#e67e22"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#3498db">1</div>
+          <div class="stat-lbl">Armadura</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:20%;background:#3498db"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#9b59b6">2</div>
+          <div class="stat-lbl">Magia</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:40%;background:#9b59b6"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#1abc9c">2</div>
+          <div class="stat-lbl">Resist&ecirc;ncia</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:40%;background:#1abc9c"></div></div>
+        </div>
+      </div>
+
+      <div class="hero-body">
+        <div class="hero-quote">"Meu lugar são todos os lugares, minha forma são todas as formas."</div>
+        <div class="hero-lore">Matriarca dos temidos Shvarai — raça alienígena que absorve características físicas de outras criaturas. Adaptada a mundos hosteis e à guerra galáctica. Ly's espalha a espécie por onde passa. Sua agenda secreta na Arena é desconhecida, mas sua presença inspira medo em todas as facções.</div>
+      </div>
+
+      <hr class="divider">
+      <h3 style="color:#1f618d">Cartas de A&ccedil;&atilde;o</h3>
+      <p style="color:var(--muted);font-size:.82rem;margin-bottom:12px">        Cartas Padr&atilde;o: 3 c&oacute;pias no baralho.
+        Habilidades desbloqueadas ao subir de n&iacute;vel (1 por n&iacute;vel, a partir do N&iacute;vel 2).
+      </p>
+      <div class="cards-row">
+          <div class="action-card card-standard">
+            <div class="card-header">
+              <span class="card-type">PADRÃO</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#1f618d33,#1f618d11)">
+              <span class="card-art-icon">🐾</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Padrão</div>
+              <div class="card-desc">1 ataque físico OU mágico (escolha antes de rolar).</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Físico ou Mágico</span></div>
+          </div>
+          <div class="action-card card-physical">
+            <div class="card-header">
+              <span class="card-type">FÍSICO</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#1f618d33,#1f618d11)">
+              <span class="card-art-icon">🦅</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Garras</div>
+              <div class="card-desc">1 ataque físico +1 dado. (3x) Crítico: +1 dano.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Corpo a corpo</span><span class="card-tag">+1 Dado</span><span class="card-tag">(3x) Crítico</span></div>
+          </div>
+          <div class="action-card card-magic">
+            <div class="card-header">
+              <span class="card-type">MÁGICO</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#1f618d33,#1f618d11)">
+              <span class="card-art-icon">🧪</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Ácido Venenoso</div>
+              <div class="card-desc">1 ataque mágico +1 dado. (4x) Paralisa: o alvo não pode se mover no próximo turno.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Mágico</span><span class="card-tag">+1 Dado</span><span class="card-tag">(4x) Paralisia</span></div>
+          </div>
+          <div class="action-card card-passive">
+            <div class="card-header">
+              <span class="card-type">PASSIVO</span>
+              <span class="card-mov">PASSIVO</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#1f618d33,#1f618d11)">
+              <span class="card-art-icon">🌵</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Corpo de Espinhos</div>
+              <div class="card-desc">Permanente: qualquer inimigo que atacar Ly's corpo a corpo recebe 1 dano automático.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Passivo</span><span class="card-tag">Retaliação</span></div>
+          </div>
+          <div class="action-card card-buff">
+            <div class="card-header">
+              <span class="card-type">BUFF</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#1f618d33,#1f618d11)">
+              <span class="card-art-icon">👾</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Forma de Monstro</div>
+              <div class="card-desc">+3 Físico, +3 Magia e +1 ao dano do Corpo de Espinhos. Dura até o próximo ataque recebido.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Buff</span><span class="card-tag">Transformação</span></div>
+          </div>
+      </div>
+
+      <hr class="divider">
+      <h3 style="color:#1f618d">Poderes</h3>
+      <p style="color:var(--muted);font-size:.82rem;margin-bottom:12px">
+        Ganhos com Pontos de Poder (PP) ao subir de n&iacute;vel. M&aacute;ximo 3 poderes simultaneamente.
+      </p>
+      <div class="powers-grid">
+          <div class="power-card pp1">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Camuflagem</span>
+              <span class="power-pp">1 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#0d2a4a,#071624)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">🌫️</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Passivo</span>
+              <div class="power-desc">PASSIVO — Na primeira vez por turno que um inimigo tentar atacar Ly's, ela rola 1 dado de defesa extra.</div>
+            </div>
+          </div>
+          <div class="power-card pp1">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Predadora</span>
+              <span class="power-pp">1 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#0a3555,#05182a)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">🎯</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Ativo</span>
+              <div class="power-desc">PASSIVO REATIVO — Imediatamente após matar um herói ou criatura, Ly's pode mover-se 2 áreas gratuitamente.</div>
+            </div>
+          </div>
+          <div class="power-card pp2">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Absorver Forma</span>
+              <span class="power-pp">2 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#0a3060,#061830)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">🔄</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Ativo</span>
+              <div class="power-desc">ATIVO — Copie o maior atributo de ataque (Físico ou Magia) de um herói visível por 3 turnos. Mov: 1</div>
+            </div>
+          </div>
+          <div class="power-card pp2">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Instinto Predatório</span>
+              <span class="power-pp">2 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#1a0d30,#0d0618)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">🩸</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Passivo</span>
+              <div class="power-desc">PASSIVO — Após matar um herói inimigo ou criatura, Ly's recupera 1 carta aleatória do cooldown.</div>
+            </div>
+          </div>
+      </div>
+    </div>
+
+    <div class="hero-page" id="page-nepher">
+      <a class="back-btn" href="#hero-gallery">&larr; Todos os Her&oacute;is</a>
+
+      <div class="hero-banner" style="border-color:#1d6a3e55">
+        <img src="nepher.jpg" alt="NEPHER">
+        <div class="hero-banner-gradient" style="background:linear-gradient(0deg,rgba(4,6,14,.97) 0%,rgba(4,6,14,.45) 40%,transparent 70%)"></div>
+        <div class="hero-banner-content">
+          <div class="hero-banner-name" style="color:#1d6a3e;text-shadow:0 0 40px #1d6a3e55">NEPHER</div>
+          <div class="hero-banner-sub">O Sniper &nbsp;&middot;&nbsp; Humano · Federação</div>
+          <div class="hero-banner-badges">
+            <span class="role-badge role-carry">Carry</span>
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-val" style="color:#e74c3c">7</div>
+          <div class="stat-lbl">Vida</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:58.333333333333336%;background:#e74c3c"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#e67e22">3</div>
+          <div class="stat-lbl">F&iacute;sico</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:60%;background:#e67e22"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#3498db">1</div>
+          <div class="stat-lbl">Armadura</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:20%;background:#3498db"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#9b59b6">1</div>
+          <div class="stat-lbl">Magia</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:20%;background:#9b59b6"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#1abc9c">1</div>
+          <div class="stat-lbl">Resist&ecirc;ncia</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:20%;background:#1abc9c"></div></div>
+        </div>
+      </div>
+
+      <div class="hero-body">
+        <div class="hero-quote">"Me dê um alvo e considere-o morto."</div>
+        <div class="hero-lore">O atirador mais letal de toda a Terra. Um sussurro no campo de batalha e dezenas caem em silêncio. O militar mais condecorado da Federação. Fuma cigarros antiquados constantemente — um hábito que seus inimigos jamais terão tempo de entender.</div>
+      </div>
+
+      <hr class="divider">
+      <h3 style="color:#1d6a3e">Cartas de A&ccedil;&atilde;o</h3>
+      <p style="color:var(--muted);font-size:.82rem;margin-bottom:12px">        Cartas Padr&atilde;o: 3 c&oacute;pias no baralho.
+        Habilidades desbloqueadas ao subir de n&iacute;vel (1 por n&iacute;vel, a partir do N&iacute;vel 2).
+      </p>
+      <div class="cards-row">
+          <div class="action-card card-physical">
+            <div class="card-header">
+              <span class="card-type">FÍSICO</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#1d6a3e33,#1d6a3e11)">
+              <span class="card-art-icon"><img src="rifle.jpg" class="card-icon-img" alt="Tiro Certeiro"></span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Padrão</div>
+              <div class="card-desc">1 ataque físico à distância. Alcance: 1.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">À distância</span><span class="card-tag">Alc. 1</span></div>
+          </div>
+          <div class="action-card card-physical">
+            <div class="card-header">
+              <span class="card-type">FÍSICO</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#1d6a3e33,#1d6a3e11)">
+              <span class="card-art-icon"><img src="tiro_certeiro.png" class="card-icon-img" alt="Tiro Certeiro"></span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Tiro Certeiro</div>
+              <div class="card-desc">1 ataque físico à distância. Alcance: 2. (3x) Crítico: +1 dano.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">À distância</span><span class="card-tag">Alc. 2</span><span class="card-tag">(3x) Crítico</span></div>
+          </div>
+          <div class="action-card card-control">
+            <div class="card-header">
+              <span class="card-type">CONTROLE</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#1d6a3e33,#1d6a3e11)">
+              <span class="card-art-icon"><img src="disparo_violento.png" class="card-icon-img" alt="Disparo Violento"></span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Disparo Violento</div>
+              <div class="card-desc">Empurra o alvo 2 áreas para longe. Alcance: 1. O alvo é paralisado por 1 rodada.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Alcance 1</span><span class="card-tag">Empurra 2</span><span class="card-tag">Paralisia</span></div>
+          </div>
+          <div class="action-card card-physical">
+            <div class="card-header">
+              <span class="card-type">FÍSICO</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#1d6a3e33,#1d6a3e11)">
+              <span class="card-art-icon"><img src="sniper.png" class="card-icon-img" alt="Mira Mortal"></span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Mira Mortal</div>
+              <div class="card-desc">1 ataque físico +1 dado. Alcance: 3.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">À distância</span><span class="card-tag">Alc. 3</span><span class="card-tag">+1 Dado</span></div>
+          </div>
+          <div class="action-card card-physical">
+            <div class="card-header">
+              <span class="card-type">FÍSICO</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#1d6a3e33,#1d6a3e11)">
+              <span class="card-art-icon"><img src="sniper.png" class="card-icon-img" alt="Mira Mortal"></span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Mete  Pé</div>
+              <div class="card-desc">1 ataque físico +1 dado. Alcance: 3.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">À distância</span><span class="card-tag">Alc. 3</span><span class="card-tag">+1 Dado</span></div>
+          </div>
+      </div>
+
+      <hr class="divider">
+      <h3 style="color:#1d6a3e">Poderes</h3>
+      <p style="color:var(--muted);font-size:.82rem;margin-bottom:12px">
+        Ganhos com Pontos de Poder (PP) ao subir de n&iacute;vel. M&aacute;ximo 3 poderes simultaneamente.
+      </p>
+      <div class="powers-grid">
+          <div class="power-card pp1">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Respiração Controlada</span>
+              <span class="power-pp">1 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#0a2a18,#051510)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">💨</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Passivo</span>
+              <div class="power-desc">PASSIVO — Se Nepher não se mover no turno, seu próximo ataque à distância ganha +1 dado.</div>
+            </div>
+          </div>
+          <div class="power-card pp1">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Tiro de Aviso</span>
+              <span class="power-pp">1 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#0d3a20,#081e10)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">⚠️</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Ativo</span>
+              <div class="power-desc">ATIVO — 1 ataque físico à distância. (3x) O alvo perde 1 de movimento no próximo turno. Alcance: 2. Mov: 1</div>
+            </div>
+          </div>
+          <div class="power-card pp2">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Granada EMP</span>
+              <span class="power-pp">2 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#0a3320,#061a10)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">💣</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Ativo</span>
+              <div class="power-desc">ATIVO — Coloca uma granada em área adjacente. Próximo turno: bots destruídos; heróis sofrem −2 dados por 1 turno. Mov: 1</div>
+            </div>
+          </div>
+          <div class="power-card pp2">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Silenciador</span>
+              <span class="power-pp">2 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#051e10,#030f08)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">🔇</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Passivo</span>
+              <div class="power-desc">PASSIVO — Ataques à distância de Nepher não podem ser respondidos com cartas de Neblina pelo alvo.</div>
+            </div>
+          </div>
+      </div>
+    </div>
+
+    <div class="hero-page" id="page-phira">
+      <a class="back-btn" href="#hero-gallery">&larr; Todos os Her&oacute;is</a>
+
+      <div class="hero-banner" style="border-color:#922b2155">
+        <img src="phira.jpg" alt="PHIRA">
+        <div class="hero-banner-gradient" style="background:linear-gradient(0deg,rgba(4,6,14,.97) 0%,rgba(4,6,14,.45) 40%,transparent 70%)"></div>
+        <div class="hero-banner-content">
+          <div class="hero-banner-name" style="color:#922b21;text-shadow:0 0 40px #922b2155">PHIRA</div>
+          <div class="hero-banner-sub">A Elementalista &nbsp;&middot;&nbsp; Altral</div>
+          <div class="hero-banner-badges">
+            <span class="role-badge role-mage">Mago</span>
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-val" style="color:#e74c3c">7</div>
+          <div class="stat-lbl">Vida</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:58.333333333333336%;background:#e74c3c"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#e67e22">0</div>
+          <div class="stat-lbl">F&iacute;sico</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:0%;background:#e67e22"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#3498db">1</div>
+          <div class="stat-lbl">Armadura</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:20%;background:#3498db"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#9b59b6">3</div>
+          <div class="stat-lbl">Magia</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:60%;background:#9b59b6"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#1abc9c">2</div>
+          <div class="stat-lbl">Resist&ecirc;ncia</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:40%;background:#1abc9c"></div></div>
+        </div>
+      </div>
+
+      <div class="hero-body">
+        <div class="hero-quote">"Encontrará entre suas próprias cinzas a verdade e a purificação."</div>
+        <div class="hero-lore">Nascida parcialmente do fogo primordial de Altralax. Sua câmara de gestação explodiu no momento do nascimento. Ensinada desde criança a manipular o elemento sagrado dos Altrals, tornou-se ícone religioso e profetisa de seu povo. Busca espalhar a chama sagrada Altral pelo universo.</div>
+      </div>
+
+      <hr class="divider">
+      <h3 style="color:#922b21">Cartas de A&ccedil;&atilde;o</h3>
+      <p style="color:var(--muted);font-size:.82rem;margin-bottom:12px">        Cartas Padr&atilde;o: 3 c&oacute;pias no baralho.
+        Habilidades desbloqueadas ao subir de n&iacute;vel (1 por n&iacute;vel, a partir do N&iacute;vel 2).
+      </p>
+      <div class="cards-row">
+          <div class="action-card card-magic">
+            <div class="card-header">
+              <span class="card-type">MÁGICO</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#922b2133,#922b2111)">
+              <span class="card-art-icon">✨</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Padrão</div>
+              <div class="card-desc">1 ataque mágico à distância. Alcance: 1.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Mágico</span><span class="card-tag">Alc. 1</span></div>
+          </div>
+          <div class="action-card card-magic">
+            <div class="card-header">
+              <span class="card-type">MÁGICO</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#922b2133,#922b2111)">
+              <span class="card-art-icon">🔥</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Bola de Fogo</div>
+              <div class="card-desc">1 ataque mágico +1 dado. Alcance: 1. (4x) Queima de Mana: o alvo descarta 1 carta aleatória da mão.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Mágico</span><span class="card-tag">+1 Dado</span><span class="card-tag">(4x) Queima Mana</span></div>
+          </div>
+          <div class="action-card card-control">
+            <div class="card-header">
+              <span class="card-type">CONTROLE</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#922b2133,#922b2111)">
+              <span class="card-art-icon">🌪️</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Implosão</div>
+              <div class="card-desc">Escolha uma área (alcance 2). Inimigos adjacentes são puxados para lá e recebem 2 de dano.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Área</span><span class="card-tag">Puxar</span><span class="card-tag">Alcance 2</span></div>
+          </div>
+          <div class="action-card card-magic">
+            <div class="card-header">
+              <span class="card-type">MÁGICO</span>
+              <span class="card-mov">MOV 3</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#922b2133,#922b2111)">
+              <span class="card-art-icon">💨</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Vapor</div>
+              <div class="card-desc">Causa 2 de dano a inimigos ao longo do caminho de movimento. Não pode revisitar área neste turno.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Rastro de dano</span><span class="card-tag">Mov: 3</span></div>
+          </div>
+          <div class="action-card card-magic">
+            <div class="card-header">
+              <span class="card-type">MÁGICO</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#922b2133,#922b2111)">
+              <span class="card-art-icon">⭕</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Anel de Fogo</div>
+              <div class="card-desc">1 ataque mágico −1 dado contra todos os inimigos na área de Phira e nas adjacentes simultaneamente.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Área total</span><span class="card-tag">Mágico</span><span class="card-tag">−1 Dado</span></div>
+          </div>
+      </div>
+
+      <hr class="divider">
+      <h3 style="color:#922b21">Poderes</h3>
+      <p style="color:var(--muted);font-size:.82rem;margin-bottom:12px">
+        Ganhos com Pontos de Poder (PP) ao subir de n&iacute;vel. M&aacute;ximo 3 poderes simultaneamente.
+      </p>
+      <div class="powers-grid">
+          <div class="power-card pp1">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Rastro de Brasas</span>
+              <span class="power-pp">1 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#4a1a00,#2d0f00)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">🌡️</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Passivo</span>
+              <div class="power-desc">PASSIVO — Após usar Vapor, as áreas percorridas causam 1 dano mágico ao primeiro inimigo que entrar, até o próximo turno de Phira.</div>
+            </div>
+          </div>
+          <div class="power-card pp1">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Escudo de Plasma</span>
+              <span class="power-pp">1 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#5a1000,#300800)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">🛡️</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Ativo</span>
+              <div class="power-desc">ATIVO — Phira ganha +2 Resistência até seu próximo turno. Inimigos que a atacarem magicamente recebem 1 dano refletido. Mov: 0</div>
+            </div>
+          </div>
+          <div class="power-card pp2">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Colapso Térmico</span>
+              <span class="power-pp">2 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#6b1200,#3d0900)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">💥</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Ativo</span>
+              <div class="power-desc">ATIVO — Escolha área a alcance 1. Inimigos nessa área e na área de Phira são puxados a um ponto central, cada um recebendo 2 dano mágico. Mov: 0</div>
+            </div>
+          </div>
+          <div class="power-card pp2">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Corpo Flamejante</span>
+              <span class="power-pp">2 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#500e00,#280700)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">🔆</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Passivo</span>
+              <div class="power-desc">PASSIVO — Phira recebe 1 menos dano de ataques mágicos. Atacantes corpo a corpo recebem 1 dano mágico de retaliação.</div>
+            </div>
+          </div>
+      </div>
+    </div>
+
+    <div class="hero-page" id="page-trapster">
+      <a class="back-btn" href="#hero-gallery">&larr; Todos os Her&oacute;is</a>
+
+      <div class="hero-banner" style="border-color:#b7770d55">
+        <img src="trapster.jpg" alt="TRAPSTER">
+        <div class="hero-banner-gradient" style="background:linear-gradient(0deg,rgba(4,6,14,.97) 0%,rgba(4,6,14,.45) 40%,transparent 70%)"></div>
+        <div class="hero-banner-content">
+          <div class="hero-banner-name" style="color:#b7770d;text-shadow:0 0 40px #b7770d55">TRAPSTER</div>
+          <div class="hero-banner-sub">Mestre das Armadilhas &nbsp;&middot;&nbsp; Origem Desconhecida</div>
+          <div class="hero-banner-badges">
+            <span class="role-badge role-specialist">Especialista</span>
+            <span class="special-rule" style="margin:0;padding:3px 10px;font-size:.72rem">&#9889; Regra especial</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-val" style="color:#e74c3c">7</div>
+          <div class="stat-lbl">Vida</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:58.333333333333336%;background:#e74c3c"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#e67e22">0</div>
+          <div class="stat-lbl">F&iacute;sico</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:0%;background:#e67e22"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#3498db">2</div>
+          <div class="stat-lbl">Armadura</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:40%;background:#3498db"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#9b59b6">3</div>
+          <div class="stat-lbl">Magia</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:60%;background:#9b59b6"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#1abc9c">1</div>
+          <div class="stat-lbl">Resist&ecirc;ncia</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:20%;background:#1abc9c"></div></div>
+        </div>
+      </div>
+
+      <div class="hero-body">
+        <div class="hero-quote">"A surpresa é a minha força."</div>
+        <div class="hero-lore">Origem completamente desconhecida. Nunca viu outro da sua espécie. Aprende instantaneamente qualquer ferramenta. Curioso e destemido, vive ao redor da Arena acumulando prêmios sem objetivo aparente. Usa armadilhas para locomoção, ataque, controle e suporte.</div>
+      </div>
+      <div class="special-rule">&#9889; Áreas com armadilhas do Trapster são consideradas adjacentes para seu movimento.</div>
+
+      <hr class="divider">
+      <h3 style="color:#b7770d">Cartas de A&ccedil;&atilde;o</h3>
+      <p style="color:var(--muted);font-size:.82rem;margin-bottom:12px">        Cartas Padr&atilde;o: 3 c&oacute;pias no baralho.
+        Habilidades desbloqueadas ao subir de n&iacute;vel (1 por n&iacute;vel, a partir do N&iacute;vel 2).
+      </p>
+      <div class="cards-row">
+          <div class="action-card card-magic">
+            <div class="card-header">
+              <span class="card-type">MÁGICO</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#b7770d33,#b7770d11)">
+              <span class="card-art-icon">🔧</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Padrão</div>
+              <div class="card-desc">1 ataque mágico contra um alvo na área.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Mágico</span></div>
+          </div>
+          <div class="action-card card-control">
+            <div class="card-header">
+              <span class="card-type">CONTROLE</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#b7770d33,#b7770d11)">
+              <span class="card-art-icon">⚙️</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Armadilha</div>
+              <div class="card-desc">Cria armadilha (alc. 1) por 1 turno. Inimigos que saem tomam 1 dano por ponto de Magia do Trapster.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Armadilha</span><span class="card-tag">Saída</span><span class="card-tag">Alc. 1</span></div>
+          </div>
+          <div class="action-card card-control">
+            <div class="card-header">
+              <span class="card-type">CONTROLE</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#b7770d33,#b7770d11)">
+              <span class="card-art-icon">🕸️</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Pegajoso</div>
+              <div class="card-desc">Cria armadilha colante (alc. 2). Inimigos têm −1 movimento e cartas de ação tornam-se Padrão enquanto lá estiverem.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Armadilha</span><span class="card-tag">Alc. 2</span><span class="card-tag">Slow</span></div>
+          </div>
+          <div class="action-card card-magic">
+            <div class="card-header">
+              <span class="card-type">MÁGICO</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#b7770d33,#b7770d11)">
+              <span class="card-art-icon">📡</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Remoto</div>
+              <div class="card-desc">Cria armadilha explosiva. No próximo turno move até 2 áreas. Explode ao ser ativada por inimigo.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Armadilha</span><span class="card-tag">Explosão</span><span class="card-tag">Gatilho</span></div>
+          </div>
+          <div class="action-card card-magic">
+            <div class="card-header">
+              <span class="card-type">MÁGICO</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#b7770d33,#b7770d11)">
+              <span class="card-art-icon">💥</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Explodir</div>
+              <div class="card-desc">Explode armadilha (alc. 2). 1 ataque mágico −1 dado na área da armadilha e todas as adjacentes. Remove a armadilha.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Explosão</span><span class="card-tag">Área</span><span class="card-tag">Alc. 2</span></div>
+          </div>
+      </div>
+
+      <hr class="divider">
+      <h3 style="color:#b7770d">Poderes</h3>
+      <p style="color:var(--muted);font-size:.82rem;margin-bottom:12px">
+        Ganhos com Pontos de Poder (PP) ao subir de n&iacute;vel. M&aacute;ximo 3 poderes simultaneamente.
+      </p>
+      <div class="powers-grid">
+          <div class="power-card pp1">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Arsenal Expandido</span>
+              <span class="power-pp">1 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#3d2800,#1e1400)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">🗃️</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Passivo</span>
+              <div class="power-desc">PASSIVO — Trapster pode manter até 2 armadilhas ativas simultaneamente. Cada armadilha dura 1 turno a mais.</div>
+            </div>
+          </div>
+          <div class="power-card pp1">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Detonação Encadeada</span>
+              <span class="power-pp">1 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#4a2d00,#251700)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">💣</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Ativo</span>
+              <div class="power-desc">ATIVO — Todas as armadilhas ativas explodem simultaneamente, causando dano em suas áreas. Remove todas. Mov: 0</div>
+            </div>
+          </div>
+          <div class="power-card pp2">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Dispositivo Fantasma</span>
+              <span class="power-pp">2 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#3a2200,#1a1000)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">👻</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Ativo</span>
+              <div class="power-desc">ATIVO — Coloca armadilha invisível (inimigos não notificados). Na primeira ativação, +1 dado de magia bônus. Mov: 1</div>
+            </div>
+          </div>
+          <div class="power-card pp2">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Eficiência Tática</span>
+              <span class="power-pp">2 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#2d1a00,#150d00)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">♻️</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Passivo</span>
+              <div class="power-desc">PASSIVO — Cada vez que uma armadilha causar dano a pelo menos 1 inimigo, Trapster recupera 1 carta do cooldown.</div>
+            </div>
+          </div>
+      </div>
+    </div>
+
+    <div class="hero-page" id="page-beast">
+      <a class="back-btn" href="#hero-gallery">&larr; Todos os Her&oacute;is</a>
+
+      <div class="hero-banner" style="border-color:#c0392b55">
+        <img src="beast.jpg" alt="BEAST">
+        <div class="hero-banner-gradient" style="background:linear-gradient(0deg,rgba(4,6,14,.97) 0%,rgba(4,6,14,.45) 40%,transparent 70%)"></div>
+        <div class="hero-banner-content">
+          <div class="hero-banner-name" style="color:#c0392b;text-shadow:0 0 40px #c0392b55">BEAST</div>
+          <div class="hero-banner-sub">A Besta Selvagem &nbsp;&middot;&nbsp; Arpos</div>
+          <div class="hero-banner-badges">
+            <span class="role-badge role-bruiser">Bruiser</span>
+            <span class="special-rule" style="margin:0;padding:3px 10px;font-size:.72rem">&#9889; Regra especial</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-val" style="color:#e74c3c">10</div>
+          <div class="stat-lbl">Vida</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:83.33333333333334%;background:#e74c3c"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#e67e22">3</div>
+          <div class="stat-lbl">F&iacute;sico</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:60%;background:#e67e22"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#3498db">1</div>
+          <div class="stat-lbl">Armadura</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:20%;background:#3498db"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#9b59b6">0</div>
+          <div class="stat-lbl">Magia</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:0%;background:#9b59b6"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#1abc9c">1</div>
+          <div class="stat-lbl">Resist&ecirc;ncia</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:20%;background:#1abc9c"></div></div>
+        </div>
+      </div>
+
+      <div class="hero-body">
+        <div class="hero-quote">"Grawwwll..."</div>
+        <div class="hero-lore">Arpos são bestas de combate de baixa inteligência, utilizadas como entretenimento pelos Héptos. Beast venceu absolutamente todas as batalhas em que foi colocado, gerando fortunas imensas. Uma raça animal que supera adversários tecnologicamente superiores através de força bruta pura e instinto indomável.</div>
+      </div>
+      <div class="special-rule">&#9889; Pode ser atacado por inimigos em áreas de refúgio (regra especial).</div>
+
+      <hr class="divider">
+      <h3 style="color:#c0392b">Cartas de A&ccedil;&atilde;o</h3>
+      <p style="color:var(--muted);font-size:.82rem;margin-bottom:12px">        Cartas Padr&atilde;o: 3 c&oacute;pias no baralho.
+        Habilidades desbloqueadas ao subir de n&iacute;vel (1 por n&iacute;vel, a partir do N&iacute;vel 2).
+      </p>
+      <div class="cards-row">
+          <div class="action-card card-physical">
+            <div class="card-header">
+              <span class="card-type">FÍSICO</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#c0392b33,#c0392b11)">
+              <span class="card-art-icon">🦷</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Padrão</div>
+              <div class="card-desc">1 ataque físico +1 dado. Causa no mínimo 1 de dano, independente da defesa.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Corpo a corpo</span><span class="card-tag">+1 Dado</span><span class="card-tag">Mín. 1 dano</span></div>
+          </div>
+          <div class="action-card card-physical">
+            <div class="card-header">
+              <span class="card-type">FÍSICO</span>
+              <span class="card-mov">MOV 2</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#c0392b33,#c0392b11)">
+              <span class="card-art-icon">👅</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Mordida</div>
+              <div class="card-desc">1 ataque físico +1 dado. Movimento 2 — Beast avança rapidamente.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Corpo a corpo</span><span class="card-tag">+1 Dado</span><span class="card-tag">Mov 2</span></div>
+          </div>
+          <div class="action-card card-physical">
+            <div class="card-header">
+              <span class="card-type">FÍSICO</span>
+              <span class="card-mov">MOV 3</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#c0392b33,#c0392b11)">
+              <span class="card-art-icon">🏃</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Investida</div>
+              <div class="card-desc">1 ataque físico. (4x) Crítico: +1 dano. Movimento 3 — Beast carrega com força total.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Corpo a corpo</span><span class="card-tag">Mov 3</span><span class="card-tag">(4x) Crítico</span></div>
+          </div>
+          <div class="action-card card-control">
+            <div class="card-header">
+              <span class="card-type">CONTROLE</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#c0392b33,#c0392b11)">
+              <span class="card-art-icon">🌊</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Atropélar</div>
+              <div class="card-desc">1 ataque físico. (5x) Paralisa: o alvo não pode mover no próximo turno.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Corpo a corpo</span><span class="card-tag">(5x) Paralisia</span></div>
+          </div>
+      </div>
+
+      <hr class="divider">
+      <h3 style="color:#c0392b">Poderes</h3>
+      <p style="color:var(--muted);font-size:.82rem;margin-bottom:12px">
+        Ganhos com Pontos de Poder (PP) ao subir de n&iacute;vel. M&aacute;ximo 3 poderes simultaneamente.
+      </p>
+      <div class="powers-grid">
+          <div class="power-card pp1">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Olfato de Sangue</span>
+              <span class="power-pp">1 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#3d0a00,#1e0500)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">🩸</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Passivo</span>
+              <div class="power-desc">PASSIVO — Beast conhece a localização de todos os inimigos, mesmo em refúgios. Refúgios perdem proteção contra Beast.</div>
+            </div>
+          </div>
+          <div class="power-card pp1">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Salto Predatório</span>
+              <span class="power-pp">1 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#4a0e00,#250700)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">🦁</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Ativo</span>
+              <div class="power-desc">ATIVO — Beast move 3 áreas ignorando reações. Deve terminar em área com inimigo. Próximo ataque ganha +1 dado. Mov: 3</div>
+            </div>
+          </div>
+          <div class="power-card pp2">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Devastar</span>
+              <span class="power-pp">2 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#5a1200,#300900)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">💀</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Ativo</span>
+              <div class="power-desc">ATIVO — 1 ataque físico separado contra cada inimigo na área (rola individualmente). Mínimo 1 dano por alvo. Mov: 1</div>
+            </div>
+          </div>
+          <div class="power-card pp2">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Pele de Ferro</span>
+              <span class="power-pp">2 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#3d0a0a,#1e0505)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">🪨</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Passivo</span>
+              <div class="power-desc">PASSIVO — Reduz em 1 todo o dano físico recebido (mínimo 1). Imune ao dano de bots.</div>
+            </div>
+          </div>
+      </div>
+    </div>
+
+    <div class="hero-page" id="page-mely">
+      <a class="back-btn" href="#hero-gallery">&larr; Todos os Her&oacute;is</a>
+
+      <div class="hero-banner" style="border-color:#148f7755">
+        <img src="mely.jpg" alt="MELY">
+        <div class="hero-banner-gradient" style="background:linear-gradient(0deg,rgba(4,6,14,.97) 0%,rgba(4,6,14,.45) 40%,transparent 70%)"></div>
+        <div class="hero-banner-content">
+          <div class="hero-banner-name" style="color:#148f77;text-shadow:0 0 40px #148f7755">MELY</div>
+          <div class="hero-banner-sub">A Exo-Guerreira &nbsp;&middot;&nbsp; Humana · Dissidência Gaia</div>
+          <div class="hero-banner-badges">
+            <span class="role-badge role-support">Suporte</span>
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-val" style="color:#e74c3c">8</div>
+          <div class="stat-lbl">Vida</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:66.66666666666666%;background:#e74c3c"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#e67e22">2</div>
+          <div class="stat-lbl">F&iacute;sico</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:40%;background:#e67e22"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#3498db">2</div>
+          <div class="stat-lbl">Armadura</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:40%;background:#3498db"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#9b59b6">2</div>
+          <div class="stat-lbl">Magia</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:40%;background:#9b59b6"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#1abc9c">2</div>
+          <div class="stat-lbl">Resist&ecirc;ncia</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:40%;background:#1abc9c"></div></div>
+        </div>
+      </div>
+
+      <div class="hero-body">
+        <div class="hero-quote">"A tecnologia serve à natureza, nunca ao contrário."</div>
+        <div class="hero-lore">Filha da Dissidência Gaia, uma das primeiras gerações de humanos não-terranos. Sua sensibilidade e força de vontade a tornaram capaz de dominar a exoarmadura experimental — uma unidade de combate que se adapta ao usuário em tempo real. Apenas aqueles com determinação inabalável conseguem pilotá-la.</div>
+      </div>
+
+      <hr class="divider">
+      <h3 style="color:#148f77">Cartas de A&ccedil;&atilde;o</h3>
+      <p style="color:var(--muted);font-size:.82rem;margin-bottom:12px">        Cartas Padr&atilde;o: 3 c&oacute;pias no baralho.
+        Habilidades desbloqueadas ao subir de n&iacute;vel (1 por n&iacute;vel, a partir do N&iacute;vel 2).
+      </p>
+      <div class="cards-row">
+          <div class="action-card card-standard">
+            <div class="card-header">
+              <span class="card-type">PADRÃO</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#148f7733,#148f7711)">
+              <span class="card-art-icon">🤖</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Padrão</div>
+              <div class="card-desc">1 ataque físico OU mágico (escolha antes de rolar).</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Físico ou Mágico</span></div>
+          </div>
+          <div class="action-card card-buff">
+            <div class="card-header">
+              <span class="card-type">BUFF</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#148f7733,#148f7711)">
+              <span class="card-art-icon">🛡️</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Proteção Máxima</div>
+              <div class="card-desc">Mely ou um aliado adjacente ganha +2 Armadura e +2 Resistência por 2 turnos.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Buff</span><span class="card-tag">Aliado ou si</span><span class="card-tag">2 turnos</span></div>
+          </div>
+          <div class="action-card card-magic">
+            <div class="card-header">
+              <span class="card-type">MÁGICO</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#148f7733,#148f7711)">
+              <span class="card-art-icon">🔆</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Raio Laser</div>
+              <div class="card-desc">1 ataque mágico à distância. Alcance: 2. (4x) Crítico: +1 dano.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Mágico</span><span class="card-tag">Alc. 2</span><span class="card-tag">(4x) Crítico</span></div>
+          </div>
+          <div class="action-card card-magic">
+            <div class="card-header">
+              <span class="card-type">MÁGICO</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#148f7733,#148f7711)">
+              <span class="card-art-icon">💥</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Explosão de Energia</div>
+              <div class="card-desc">1 ataque mágico −1 dado atingindo a área de Mely e todas as adjacentes simultaneamente.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Mágico</span><span class="card-tag">Área</span><span class="card-tag">−1 Dado</span></div>
+          </div>
+          <div class="action-card card-buff">
+            <div class="card-header">
+              <span class="card-type">BUFF</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#148f7733,#148f7711)">
+              <span class="card-art-icon">⚡</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Modo Assalto</div>
+              <div class="card-desc">A exoarmadura entra em modo ofensivo: +1 Físico e +1 Magia por 3 turnos.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Buff</span><span class="card-tag">+1 Físico</span><span class="card-tag">+1 Magia</span><span class="card-tag">3 turnos</span></div>
+          </div>
+      </div>
+
+      <hr class="divider">
+      <h3 style="color:#148f77">Poderes</h3>
+      <p style="color:var(--muted);font-size:.82rem;margin-bottom:12px">
+        Ganhos com Pontos de Poder (PP) ao subir de n&iacute;vel. M&aacute;ximo 3 poderes simultaneamente.
+      </p>
+      <div class="powers-grid">
+          <div class="power-card pp1">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Análise de Combate</span>
+              <span class="power-pp">1 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#004a40,#002820)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">📊</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Passivo</span>
+              <div class="power-desc">PASSIVO — No início de cada turno, Mely sabe o HP exato de todos os heróis no tabuleiro.</div>
+            </div>
+          </div>
+          <div class="power-card pp1">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Pulso de Repulsa</span>
+              <span class="power-pp">1 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#005540,#002a20)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">🌊</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Ativo</span>
+              <div class="power-desc">ATIVO — Empurra todos os inimigos na mesma área 1 área para longe. Cada um recebe 1 dano mágico. Mov: 0</div>
+            </div>
+          </div>
+          <div class="power-card pp2">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Overclocking</span>
+              <span class="power-pp">2 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#006650,#003328)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">🔋</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Ativo</span>
+              <div class="power-desc">ATIVO — Mely usa 2 cartas de ação em sequência. Após a segunda ação, recebe 2 de dano pela sobrecarga. Mov: 1</div>
+            </div>
+          </div>
+          <div class="power-card pp2">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Protocolo de Emergência</span>
+              <span class="power-pp">2 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#004d3d,#002620)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">🚨</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Passivo</span>
+              <div class="power-desc">PASSIVO — Quando qualquer aliado cair para 3 HP ou menos, Mely usa Proteção Máxima nele como reação (1× por turno).</div>
+            </div>
+          </div>
+      </div>
+    </div>
+
+    <div class="hero-page" id="page-dowsher">
+      <a class="back-btn" href="#hero-gallery">&larr; Todos os Her&oacute;is</a>
+
+      <div class="hero-banner" style="border-color:#6c348355">
+        <img src="dowsher.jpg" alt="DOWSHER">
+        <div class="hero-banner-gradient" style="background:linear-gradient(0deg,rgba(4,6,14,.97) 0%,rgba(4,6,14,.45) 40%,transparent 70%)"></div>
+        <div class="hero-banner-content">
+          <div class="hero-banner-name" style="color:#6c3483;text-shadow:0 0 40px #6c348355">DOWSHER</div>
+          <div class="hero-banner-sub">Príncipe das Sombras &nbsp;&middot;&nbsp; Humano · Federação</div>
+          <div class="hero-banner-badges">
+            <span class="role-badge role-dark">Mago Sombrio</span>
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-val" style="color:#e74c3c">7</div>
+          <div class="stat-lbl">Vida</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:58.333333333333336%;background:#e74c3c"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#e67e22">0</div>
+          <div class="stat-lbl">F&iacute;sico</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:0%;background:#e67e22"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#3498db">1</div>
+          <div class="stat-lbl">Armadura</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:20%;background:#3498db"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#9b59b6">3</div>
+          <div class="stat-lbl">Magia</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:60%;background:#9b59b6"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" style="color:#1abc9c">1</div>
+          <div class="stat-lbl">Resist&ecirc;ncia</div>
+          <div class="stat-bar"><div class="stat-bar-fill" style="width:20%;background:#1abc9c"></div></div>
+        </div>
+      </div>
+
+      <div class="hero-body">
+        <div class="hero-quote">"Tudo o que existe pode ser dobrado à minha vontade."</div>
+        <div class="hero-lore">Príncipe das sombras, senhor da matéria escura, herdeiro do poder Imperial. Dowsher brinca na Arena com seu domínio sobre o visível e o invisível. Filho do grande Imperador, arrisca-se em busca de fama. Sua vaidade e arrogância são suas maiores fraquezas.</div>
+      </div>
+
+      <hr class="divider">
+      <h3 style="color:#6c3483">Cartas de A&ccedil;&atilde;o</h3>
+      <p style="color:var(--muted);font-size:.82rem;margin-bottom:12px">        Cartas Padr&atilde;o: 3 c&oacute;pias no baralho.
+        Habilidades desbloqueadas ao subir de n&iacute;vel (1 por n&iacute;vel, a partir do N&iacute;vel 2).
+      </p>
+      <div class="cards-row">
+          <div class="action-card card-magic">
+            <div class="card-header">
+              <span class="card-type">MÁGICO</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#6c348333,#6c348311)">
+              <span class="card-art-icon">🌑</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Padrão</div>
+              <div class="card-desc">1 ataque mágico. Matéria escura condensada lançada contra o alvo.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Mágico</span></div>
+          </div>
+          <div class="action-card card-control">
+            <div class="card-header">
+              <span class="card-type">CONTROLE</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#6c348333,#6c348311)">
+              <span class="card-art-icon">🕳️</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Buraco Negro</div>
+              <div class="card-desc">Atrai todos os inimigos adjacentes para a área de Dowsher. Cada um recebe 1 dano mágico. Alcance: 1.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Área</span><span class="card-tag">Puxar</span><span class="card-tag">1 Dano</span><span class="card-tag">Alc. 1</span></div>
+          </div>
+          <div class="action-card card-magic">
+            <div class="card-header">
+              <span class="card-type">MÁGICO</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#6c348333,#6c348311)">
+              <span class="card-art-icon">✨</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Oscilação Cósmica</div>
+              <div class="card-desc">1 ataque mágico. (3x) Dowsher se teletransporta para área adjacente ao alvo após o ataque.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Mágico</span><span class="card-tag">(3x) Teleporte</span></div>
+          </div>
+          <div class="action-card card-control">
+            <div class="card-header">
+              <span class="card-type">CONTROLE</span>
+              <span class="card-mov">MOV 1</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#6c348333,#6c348311)">
+              <span class="card-art-icon">🌫️</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Matéria Negra</div>
+              <div class="card-desc">Cria zona de escuridão em área adjacente (alc. 1). Inimigos têm −1 dado de ataque e −1 movimento por 2 turnos.</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Debuff em área</span><span class="card-tag">Alc. 1</span><span class="card-tag">2 turnos</span></div>
+          </div>
+          <div class="action-card card-passive">
+            <div class="card-header">
+              <span class="card-type">PASSIVO</span>
+              <span class="card-mov">PASSIVO</span>
+            </div>
+            <div class="card-art" style="background:linear-gradient(135deg,#6c348333,#6c348311)">
+              <span class="card-art-icon">👑</span>
+            </div>
+            <div class="card-body">
+              <div class="card-name">Vazio Imperial</div>
+              <div class="card-desc">Permanente: Dowsher recebe 1 menos dano de ataques físicos (mínimo 1).</div>
+            </div>
+            <div class="card-footer"><span class="card-tag">Passivo</span><span class="card-tag">−1 dano físico</span></div>
+          </div>
+      </div>
+
+      <hr class="divider">
+      <h3 style="color:#6c3483">Poderes</h3>
+      <p style="color:var(--muted);font-size:.82rem;margin-bottom:12px">
+        Ganhos com Pontos de Poder (PP) ao subir de n&iacute;vel. M&aacute;ximo 3 poderes simultaneamente.
+      </p>
+      <div class="powers-grid">
+          <div class="power-card pp1">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Ilusão de Grandeza</span>
+              <span class="power-pp">1 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#2a0a40,#150520)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">🪞</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Passivo</span>
+              <div class="power-desc">PASSIVO — Uma vez por turno quando atacado, Dowsher pode "aparecer" em área adjacente: o atacante deve rerolar o ataque.</div>
+            </div>
+          </div>
+          <div class="power-card pp1">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Gravitação Reversa</span>
+              <span class="power-pp">1 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#330d4d,#1a0628)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">↕️</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Ativo</span>
+              <div class="power-desc">ATIVO — Empurra todos os inimigos em áreas adjacentes 2 espaços para longe. Sem dados necessários. Mov: 0</div>
+            </div>
+          </div>
+          <div class="power-card pp2">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Toque da Morte</span>
+              <span class="power-pp">2 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#3d0a55,#1e052a)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">☠️</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Ativo</span>
+              <div class="power-desc">ATIVO — 1 ataque mágico a alcance 1. Se dano ≥ 4, Queima de Mana dupla (descarta 2 cartas). Mov: 1</div>
+            </div>
+          </div>
+          <div class="power-card pp2">
+            <div class="power-card-header">
+              <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Presença Sombria</span>
+              <span class="power-pp">2 PP</span>
+            </div>
+            <div class="power-card-art" style="background:linear-gradient(135deg,#2d0840,#160420)">
+              <span style="position:relative;z-index:1;font-size:1.8rem">🌑</span>
+            </div>
+            <div class="power-card-body">
+              <span class="power-type-badge">Passivo</span>
+              <div class="power-desc">PASSIVO — Inimigos que iniciem turno adjacentes a Dowsher têm −1 dado em seu primeiro ataque daquele turno.</div>
+            </div>
+          </div>
+      </div>
+    </div>
+  </div>
 </main>
-
-<!-- Card modal -->
-<div id="modal-overlay">
-  <button id="modal-close" onclick="closeModal()">✕</button>
-  <div id="modal-card"></div>
-</div>
-
-<script src="js/data.js"></script>
-<script src="js/app.js"></script>
 </body>
 </html>

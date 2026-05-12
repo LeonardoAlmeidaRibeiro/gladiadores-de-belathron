@@ -14,7 +14,8 @@
     <a href="index.html">Universo</a>
     <a href="rules.html">Regras</a>
     <a href="heroes.html">Heróis</a>
-    <a href="powers.html">Poderes</a>
+    <a href="powers.html" class="active">Poderes</a>
+    <a href="decks.html">Decks</a>
     <a href="equipment.html">Equipamentos</a>
     <a href="fog.html">Neblina</a>
     <a href="reference.html">Referência</a>
@@ -43,12 +44,479 @@
       <tr><td>5</td><td>4</td><td>2–3</td></tr>
     </table>
   </div>
+  <div id="powers-all">
+  <h3 style="color:#a93226;margin-top:28px">
+    <a href="heroes.html#page-herco">HERCO &mdash; O Guerreiro</a>
+    <span style="font-size:.75rem;color:var(--muted)">&nearr; Ver her&oacute;i</span>
+  </h3>
+  <div class="powers-grid">
+      <div class="power-card pp1">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Postura de Defesa</span>
+          <span class="power-pp">1 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#4a0e0e,#2d0505)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">🛡️</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Passivo</span>
+          <div class="power-desc">PASSIVO — Enquanto Herco não atacar durante seu turno, ganha +2 Armadura temporária até o início do próximo turno.</div>
+        </div>
+      </div>
+      <div class="power-card pp1">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Punho de Honra</span>
+          <span class="power-pp">1 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#6b1a0a,#3d0a05)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">👊</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Ativo</span>
+          <div class="power-desc">ATIVO — 1 ataque físico. Se total de ataque ≥ 4, o alvo perde 1 Armadura até fim do turno (mínimo 0). Mov: 1</div>
+        </div>
+      </div>
+      <div class="power-card pp2">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Grito de Desafio</span>
+          <span class="power-pp">2 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#7d1a1a,#500a0a)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">📣</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Ativo</span>
+          <div class="power-desc">ATIVO — Todos os inimigos na área de Herco devem atacá-lo neste turno. Para cada inimigo que o mirar, Herco ganha +1 Armadura temporária. Mov: 0</div>
+        </div>
+      </div>
+      <div class="power-card pp2">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Cicatrizes de Batalha</span>
+          <span class="power-pp">2 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#5a1505,#350d03)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">⭐</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Passivo</span>
+          <div class="power-desc">PASSIVO — Cada vez que Herco morre e renasce, ganha +1 Físico permanente (máximo +2 acumulado).</div>
+        </div>
+      </div>
+  </div>
 
-  <!-- Powers per hero (injected by app.js) -->
-  <div id="powers-all"></div>
+  <h3 style="color:#1f618d;margin-top:28px">
+    <a href="heroes.html#page-lys">LY'S &mdash; A Metamorfa</a>
+    <span style="font-size:.75rem;color:var(--muted)">&nearr; Ver her&oacute;i</span>
+  </h3>
+  <div class="powers-grid">
+      <div class="power-card pp1">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Camuflagem</span>
+          <span class="power-pp">1 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#0d2a4a,#071624)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">🌫️</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Passivo</span>
+          <div class="power-desc">PASSIVO — Na primeira vez por turno que um inimigo tentar atacar Ly's, ela rola 1 dado de defesa extra.</div>
+        </div>
+      </div>
+      <div class="power-card pp1">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Predadora</span>
+          <span class="power-pp">1 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#0a3555,#05182a)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">🎯</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Ativo</span>
+          <div class="power-desc">PASSIVO REATIVO — Imediatamente após matar um herói ou criatura, Ly's pode mover-se 2 áreas gratuitamente.</div>
+        </div>
+      </div>
+      <div class="power-card pp2">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Absorver Forma</span>
+          <span class="power-pp">2 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#0a3060,#061830)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">🔄</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Ativo</span>
+          <div class="power-desc">ATIVO — Copie o maior atributo de ataque (Físico ou Magia) de um herói visível por 3 turnos. Mov: 1</div>
+        </div>
+      </div>
+      <div class="power-card pp2">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Instinto Predatório</span>
+          <span class="power-pp">2 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#1a0d30,#0d0618)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">🩸</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Passivo</span>
+          <div class="power-desc">PASSIVO — Após matar um herói inimigo ou criatura, Ly's recupera 1 carta aleatória do cooldown.</div>
+        </div>
+      </div>
+  </div>
+
+  <h3 style="color:#1d6a3e;margin-top:28px">
+    <a href="heroes.html#page-nepher">NEPHER &mdash; O Sniper</a>
+    <span style="font-size:.75rem;color:var(--muted)">&nearr; Ver her&oacute;i</span>
+  </h3>
+  <div class="powers-grid">
+      <div class="power-card pp1">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Respiração Controlada</span>
+          <span class="power-pp">1 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#0a2a18,#051510)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">💨</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Passivo</span>
+          <div class="power-desc">PASSIVO — Se Nepher não se mover no turno, seu próximo ataque à distância ganha +1 dado.</div>
+        </div>
+      </div>
+      <div class="power-card pp1">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Tiro de Aviso</span>
+          <span class="power-pp">1 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#0d3a20,#081e10)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">⚠️</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Ativo</span>
+          <div class="power-desc">ATIVO — 1 ataque físico à distância. (3x) O alvo perde 1 de movimento no próximo turno. Alcance: 2. Mov: 1</div>
+        </div>
+      </div>
+      <div class="power-card pp2">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Granada EMP</span>
+          <span class="power-pp">2 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#0a3320,#061a10)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">💣</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Ativo</span>
+          <div class="power-desc">ATIVO — Coloca uma granada em área adjacente. Próximo turno: bots destruídos; heróis sofrem −2 dados por 1 turno. Mov: 1</div>
+        </div>
+      </div>
+      <div class="power-card pp2">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Silenciador</span>
+          <span class="power-pp">2 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#051e10,#030f08)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">🔇</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Passivo</span>
+          <div class="power-desc">PASSIVO — Ataques à distância de Nepher não podem ser respondidos com cartas de Neblina pelo alvo.</div>
+        </div>
+      </div>
+  </div>
+
+  <h3 style="color:#922b21;margin-top:28px">
+    <a href="heroes.html#page-phira">PHIRA &mdash; A Elementalista</a>
+    <span style="font-size:.75rem;color:var(--muted)">&nearr; Ver her&oacute;i</span>
+  </h3>
+  <div class="powers-grid">
+      <div class="power-card pp1">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Rastro de Brasas</span>
+          <span class="power-pp">1 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#4a1a00,#2d0f00)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">🌡️</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Passivo</span>
+          <div class="power-desc">PASSIVO — Após usar Vapor, as áreas percorridas causam 1 dano mágico ao primeiro inimigo que entrar, até o próximo turno de Phira.</div>
+        </div>
+      </div>
+      <div class="power-card pp1">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Escudo de Plasma</span>
+          <span class="power-pp">1 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#5a1000,#300800)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">🛡️</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Ativo</span>
+          <div class="power-desc">ATIVO — Phira ganha +2 Resistência até seu próximo turno. Inimigos que a atacarem magicamente recebem 1 dano refletido. Mov: 0</div>
+        </div>
+      </div>
+      <div class="power-card pp2">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Colapso Térmico</span>
+          <span class="power-pp">2 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#6b1200,#3d0900)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">💥</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Ativo</span>
+          <div class="power-desc">ATIVO — Escolha área a alcance 1. Inimigos nessa área e na área de Phira são puxados a um ponto central, cada um recebendo 2 dano mágico. Mov: 0</div>
+        </div>
+      </div>
+      <div class="power-card pp2">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Corpo Flamejante</span>
+          <span class="power-pp">2 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#500e00,#280700)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">🔆</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Passivo</span>
+          <div class="power-desc">PASSIVO — Phira recebe 1 menos dano de ataques mágicos. Atacantes corpo a corpo recebem 1 dano mágico de retaliação.</div>
+        </div>
+      </div>
+  </div>
+
+  <h3 style="color:#b7770d;margin-top:28px">
+    <a href="heroes.html#page-trapster">TRAPSTER &mdash; Mestre das Armadilhas</a>
+    <span style="font-size:.75rem;color:var(--muted)">&nearr; Ver her&oacute;i</span>
+  </h3>
+  <div class="powers-grid">
+      <div class="power-card pp1">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Arsenal Expandido</span>
+          <span class="power-pp">1 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#3d2800,#1e1400)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">🗃️</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Passivo</span>
+          <div class="power-desc">PASSIVO — Trapster pode manter até 2 armadilhas ativas simultaneamente. Cada armadilha dura 1 turno a mais.</div>
+        </div>
+      </div>
+      <div class="power-card pp1">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Detonação Encadeada</span>
+          <span class="power-pp">1 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#4a2d00,#251700)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">💣</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Ativo</span>
+          <div class="power-desc">ATIVO — Todas as armadilhas ativas explodem simultaneamente, causando dano em suas áreas. Remove todas. Mov: 0</div>
+        </div>
+      </div>
+      <div class="power-card pp2">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Dispositivo Fantasma</span>
+          <span class="power-pp">2 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#3a2200,#1a1000)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">👻</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Ativo</span>
+          <div class="power-desc">ATIVO — Coloca armadilha invisível (inimigos não notificados). Na primeira ativação, +1 dado de magia bônus. Mov: 1</div>
+        </div>
+      </div>
+      <div class="power-card pp2">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Eficiência Tática</span>
+          <span class="power-pp">2 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#2d1a00,#150d00)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">♻️</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Passivo</span>
+          <div class="power-desc">PASSIVO — Cada vez que uma armadilha causar dano a pelo menos 1 inimigo, Trapster recupera 1 carta do cooldown.</div>
+        </div>
+      </div>
+  </div>
+
+  <h3 style="color:#c0392b;margin-top:28px">
+    <a href="heroes.html#page-beast">BEAST &mdash; A Besta Selvagem</a>
+    <span style="font-size:.75rem;color:var(--muted)">&nearr; Ver her&oacute;i</span>
+  </h3>
+  <div class="powers-grid">
+      <div class="power-card pp1">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Olfato de Sangue</span>
+          <span class="power-pp">1 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#3d0a00,#1e0500)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">🩸</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Passivo</span>
+          <div class="power-desc">PASSIVO — Beast conhece a localização de todos os inimigos, mesmo em refúgios. Refúgios perdem proteção contra Beast.</div>
+        </div>
+      </div>
+      <div class="power-card pp1">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Salto Predatório</span>
+          <span class="power-pp">1 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#4a0e00,#250700)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">🦁</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Ativo</span>
+          <div class="power-desc">ATIVO — Beast move 3 áreas ignorando reações. Deve terminar em área com inimigo. Próximo ataque ganha +1 dado. Mov: 3</div>
+        </div>
+      </div>
+      <div class="power-card pp2">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Devastar</span>
+          <span class="power-pp">2 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#5a1200,#300900)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">💀</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Ativo</span>
+          <div class="power-desc">ATIVO — 1 ataque físico separado contra cada inimigo na área (rola individualmente). Mínimo 1 dano por alvo. Mov: 1</div>
+        </div>
+      </div>
+      <div class="power-card pp2">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Pele de Ferro</span>
+          <span class="power-pp">2 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#3d0a0a,#1e0505)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">🪨</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Passivo</span>
+          <div class="power-desc">PASSIVO — Reduz em 1 todo o dano físico recebido (mínimo 1). Imune ao dano de bots.</div>
+        </div>
+      </div>
+  </div>
+
+  <h3 style="color:#148f77;margin-top:28px">
+    <a href="heroes.html#page-mely">MELY &mdash; A Exo-Guerreira</a>
+    <span style="font-size:.75rem;color:var(--muted)">&nearr; Ver her&oacute;i</span>
+  </h3>
+  <div class="powers-grid">
+      <div class="power-card pp1">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Análise de Combate</span>
+          <span class="power-pp">1 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#004a40,#002820)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">📊</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Passivo</span>
+          <div class="power-desc">PASSIVO — No início de cada turno, Mely sabe o HP exato de todos os heróis no tabuleiro.</div>
+        </div>
+      </div>
+      <div class="power-card pp1">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Pulso de Repulsa</span>
+          <span class="power-pp">1 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#005540,#002a20)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">🌊</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Ativo</span>
+          <div class="power-desc">ATIVO — Empurra todos os inimigos na mesma área 1 área para longe. Cada um recebe 1 dano mágico. Mov: 0</div>
+        </div>
+      </div>
+      <div class="power-card pp2">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Overclocking</span>
+          <span class="power-pp">2 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#006650,#003328)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">🔋</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Ativo</span>
+          <div class="power-desc">ATIVO — Mely usa 2 cartas de ação em sequência. Após a segunda ação, recebe 2 de dano pela sobrecarga. Mov: 1</div>
+        </div>
+      </div>
+      <div class="power-card pp2">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Protocolo de Emergência</span>
+          <span class="power-pp">2 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#004d3d,#002620)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">🚨</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Passivo</span>
+          <div class="power-desc">PASSIVO — Quando qualquer aliado cair para 3 HP ou menos, Mely usa Proteção Máxima nele como reação (1× por turno).</div>
+        </div>
+      </div>
+  </div>
+
+  <h3 style="color:#6c3483;margin-top:28px">
+    <a href="heroes.html#page-dowsher">DOWSHER &mdash; Príncipe das Sombras</a>
+    <span style="font-size:.75rem;color:var(--muted)">&nearr; Ver her&oacute;i</span>
+  </h3>
+  <div class="powers-grid">
+      <div class="power-card pp1">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Ilusão de Grandeza</span>
+          <span class="power-pp">1 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#2a0a40,#150520)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">🪞</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Passivo</span>
+          <div class="power-desc">PASSIVO — Uma vez por turno quando atacado, Dowsher pode "aparecer" em área adjacente: o atacante deve rerolar o ataque.</div>
+        </div>
+      </div>
+      <div class="power-card pp1">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Gravitação Reversa</span>
+          <span class="power-pp">1 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#330d4d,#1a0628)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">↕️</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Ativo</span>
+          <div class="power-desc">ATIVO — Empurra todos os inimigos em áreas adjacentes 2 espaços para longe. Sem dados necessários. Mov: 0</div>
+        </div>
+      </div>
+      <div class="power-card pp2">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Toque da Morte</span>
+          <span class="power-pp">2 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#3d0a55,#1e052a)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">☠️</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Ativo</span>
+          <div class="power-desc">ATIVO — 1 ataque mágico a alcance 1. Se dano ≥ 4, Queima de Mana dupla (descarta 2 cartas). Mov: 1</div>
+        </div>
+      </div>
+      <div class="power-card pp2">
+        <div class="power-card-header">
+          <span style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.8)">Presença Sombria</span>
+          <span class="power-pp">2 PP</span>
+        </div>
+        <div class="power-card-art" style="background:linear-gradient(135deg,#2d0840,#160420)">
+          <span style="position:relative;z-index:1;font-size:1.8rem">🌑</span>
+        </div>
+        <div class="power-card-body">
+          <span class="power-type-badge">Passivo</span>
+          <div class="power-desc">PASSIVO — Inimigos que iniciem turno adjacentes a Dowsher têm −1 dado em seu primeiro ataque daquele turno.</div>
+        </div>
+      </div>
+  </div>
+  </div>
 </main>
-
-<script src="js/data.js"></script>
-<script src="js/app.js"></script>
 </body>
 </html>
