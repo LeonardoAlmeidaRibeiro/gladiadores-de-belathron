@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gladiadores de Belathron — Neblina</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">Gladiadores de <span>Belathron</span></div>
+  <nav>
+    <a href="index.html">Universo</a>
+    <a href="rules.html">Regras</a>
+    <a href="heroes.html">Heróis</a>
+    <a href="powers.html">Poderes</a>
+    <a href="equipment.html">Equipamentos</a>
+    <a href="fog.html">Neblina</a>
+    <a href="reference.html">Referência</a>
+  </nav>
+</header>
+
+<main class="section active">
+  <h2>Cartas de Neblina</h2>
+  <p style="color:var(--muted)">
+    As Cartas de Neblina são embaralhadas no <strong>Baralho de Turno</strong> (29 cartas no total,
+    com marcadores nos turnos 4, 8, 12, 16, 20 e 24). Quando reveladas, o efeito entra em vigor
+    imediatamente e dura até o início do próximo turno, salvo indicação.
+  </p>
+
+  <h3>Baralho de Turno</h3>
+  <div class="rb">
+    <p>Estrutura do baralho (29 cartas): <strong>Início</strong> → eventos aleatórios nos turnos
+    marcados → <strong>Fim</strong>. Cartas de Neblina são distribuídas entre os marcos de turno.</p>
+    <table>
+      <tr><th>Marco</th><th>Turno 4</th><th>Turno 8</th><th>Turno 12</th><th>Turno 16</th><th>Turno 20</th><th>Turno 24</th><th>Fim</th></tr>
+      <tr><td>Efeito</td><td>Evento</td><td>Criaturas Renascem</td><td>Evento</td><td>Evento</td><td>Criaturas Renascem</td><td>Evento</td><td>Resultado</td></tr>
+    </table>
+  </div>
+
+  <h3>Eventos de Turno Fixos</h3>
+  <div class="fog-grid">
+    <div class="fog-card" style="border-color:#2c4a2c">
+      <div class="fog-name" style="color:#2ecc71">
+        <span class="fog-count" style="background:rgba(46,204,113,.15);color:#2ecc71">Turno 8 e 20</span>
+        Renascimento das Criaturas
+      </div>
+      <div class="fog-desc">Tatu e Varuss retornam aos seus locais originais nos Mezaninos com HP máximo.</div>
+    </div>
+    <div class="fog-card" style="border-color:#3a1f50">
+      <div class="fog-name" style="color:#c39bd3">
+        <span class="fog-count" style="background:rgba(195,155,211,.15);color:#c39bd3">Último turno</span>
+        Fim da Arena
+      </div>
+      <div class="fog-desc">O jogo termina. O time com mais XP vence. Em caso de empate: mais mícrons + valor total dos equipamentos equipados.</div>
+    </div>
+  </div>
+
+  <h3>Cartas de Neblina — Eventos Aleatórios</h3>
+  <p style="color:var(--muted);font-size:.85rem;margin-bottom:14px">
+    Embaralhe estas cartas para distribuir nos espaços entre os marcos do Baralho de Turno.
+  </p>
+
+  <div class="fog-grid">
+
+    <div class="fog-card">
+      <div class="fog-name">
+        <span class="fog-count">×2</span>
+        Neblina Espessa
+      </div>
+      <div class="fog-desc">Todos os jogadores devem revelar publicamente em qual área estão neste momento. Os efeitos de ocultamento e refúgio são ignorados por este turno.</div>
+    </div>
+
+    <div class="fog-card">
+      <div class="fog-name">
+        <span class="fog-count">×2</span>
+        Chuva Ácida
+      </div>
+      <div class="fog-desc">Heróis que estejam nos Mezaninos (áreas centrais) recebem 1 dano mágico no início do turno. Criaturas selvagens nos Mezaninos não são afetadas.</div>
+    </div>
+
+    <div class="fog-card">
+      <div class="fog-name">
+        <span class="fog-count">×2</span>
+        Tempestade Galáctica
+      </div>
+      <div class="fog-desc">Todos os heróis perdem 1 de movimento neste turno (mínimo 0). Bots não são afetados.</div>
+    </div>
+
+    <div class="fog-card">
+      <div class="fog-name">
+        <span class="fog-count">×2</span>
+        Surto de Energia
+      </div>
+      <div class="fog-desc">Cada herói pode, imediatamente, comprar 1 carta aleatória do próprio cooldown de volta para a mão.</div>
+    </div>
+
+    <div class="fog-card">
+      <div class="fog-name">
+        <span class="fog-count">×1</span>
+        Raios Cósmicos
+      </div>
+      <div class="fog-desc">Todos os heróis recebem 1 dano (não reduzível por Armadura ou Resistência). Torres e bots não são afetados.</div>
+    </div>
+
+    <div class="fog-card">
+      <div class="fog-name">
+        <span class="fog-count">×1</span>
+        Falha na IA
+      </div>
+      <div class="fog-desc">A fase de IA (Fase 3) deste turno é ignorada. Bots e torres não executam ações. O turno termina após as ações dos jogadores.</div>
+    </div>
+
+    <div class="fog-card">
+      <div class="fog-name">
+        <span class="fog-count">×1</span>
+        Reforços de Bot
+      </div>
+      <div class="fog-desc">Cada time recebe 1 bot adicional que surge imediatamente na Base aliada. Bots entram no jogo no início da Fase 3 deste turno.</div>
+    </div>
+
+    <div class="fog-card">
+      <div class="fog-name">
+        <span class="fog-count">×1</span>
+        Campo Gravitacional
+      </div>
+      <div class="fog-desc">Todos os heróis têm −1 de movimento neste turno. Bots avançam 2 áreas em vez de 1 durante a Fase 3.</div>
+    </div>
+
+    <div class="fog-card">
+      <div class="fog-name">
+        <span class="fog-count">×1</span>
+        Recalibração de Mícrons
+      </div>
+      <div class="fog-desc">Cada time recebe imediatamente 2 mícrons. O time com menos mícrons no momento recebe 1 mícron adicional.</div>
+    </div>
+
+    <div class="fog-card">
+      <div class="fog-name">
+        <span class="fog-count">×1</span>
+        Escudo Holográfico
+      </div>
+      <div class="fog-desc">Todas as torres ativas de ambos os times ganham +2 HP temporário. O HP extra desaparece no início do próximo turno (HP não pode exceder o máximo original com este bônus).</div>
+    </div>
+
+    <div class="fog-card">
+      <div class="fog-name">
+        <span class="fog-count">×1</span>
+        Anomalia de Dados
+      </div>
+      <div class="fog-desc">Neste turno, cada herói deve usar pelo menos 2 dados de ataque em qualquer ataque (mesmo que normalmente usasse 1). Aplica-se ao primeiro ataque do turno de cada herói.</div>
+    </div>
+
+    <div class="fog-card">
+      <div class="fog-name">
+        <span class="fog-count">×1</span>
+        Silêncio da Neblina
+      </div>
+      <div class="fog-desc">Cartas de Habilidade (não Padrão) custam +1 de movimento adicional para serem jogadas neste turno.</div>
+    </div>
+
+    <div class="fog-card">
+      <div class="fog-name">
+        <span class="fog-count">×1</span>
+        Portal Instável
+      </div>
+      <div class="fog-desc">Cada time escolhe 1 herói próprio. O herói escolhido é teleportado imediatamente para a Base aliada e restaura HP total. Não pode ser teleportado para área com inimigos.</div>
+    </div>
+
+    <div class="fog-card">
+      <div class="fog-name">
+        <span class="fog-count">×1</span>
+        Overdrive
+      </div>
+      <div class="fog-desc">O time que tiver mais XP total neste momento ganha +1 mícron por herói vivo em campo. Em caso de empate, nenhum time recebe.</div>
+    </div>
+
+  </div>
+
+  <h3>Cartas de Neblina Reativas</h3>
+  <p style="color:var(--muted);font-size:.85rem;margin-bottom:14px">
+    Cartas reativas são mantidas na mão e jogadas fora do turno do jogador como resposta a eventos.
+    Cada herói começa com <strong>0 cartas reativas</strong>; elas são obtidas por habilidades ou equipamentos específicos.
+  </p>
+  <div class="fog-grid">
+    <div class="fog-card" style="border-color:#4a3a1a">
+      <div class="fog-name" style="color:#f1c40f">
+        <span class="fog-count" style="background:rgba(241,196,15,.15);color:#f1c40f">Reativa</span>
+        Esquivar
+      </div>
+      <div class="fog-desc">Jogue quando você for alvo de um ataque. Role 1 dado de defesa adicional contra esse ataque.</div>
+    </div>
+    <div class="fog-card" style="border-color:#4a3a1a">
+      <div class="fog-name" style="color:#f1c40f">
+        <span class="fog-count" style="background:rgba(241,196,15,.15);color:#f1c40f">Reativa</span>
+        Interferência
+      </div>
+      <div class="fog-desc">Jogue quando um aliado adjacente for atacado. O atacante deve rerolar 1 dado de ataque (deve aceitar o segundo resultado).</div>
+    </div>
+    <div class="fog-card" style="border-color:#4a3a1a">
+      <div class="fog-name" style="color:#f1c40f">
+        <span class="fog-count" style="background:rgba(241,196,15,.15);color:#f1c40f">Reativa</span>
+        Cobertura
+      </div>
+      <div class="fog-desc">Jogue ao ser alvo de qualquer efeito de controle (paralisia, empurrão, atração). Cancele o efeito de controle. O dano, se houver, ainda é aplicado.</div>
+    </div>
+  </div>
+</main>
+
+<script>
+  document.querySelectorAll('nav a').forEach(a => {
+    if (a.getAttribute('href') === 'fog.html') a.classList.add('active');
+  });
+</script>
+</body>
+</html>

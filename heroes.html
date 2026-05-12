@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gladiadores de Belathron — Heróis</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">Gladiadores de <span>Belathron</span></div>
+  <nav>
+    <a href="index.html">Universo</a>
+    <a href="rules.html">Regras</a>
+    <a href="heroes.html">Heróis</a>
+    <a href="powers.html">Poderes</a>
+    <a href="equipment.html">Equipamentos</a>
+    <a href="fog.html">Neblina</a>
+    <a href="reference.html">Referência</a>
+  </nav>
+</header>
+
+<main class="section active">
+  <!-- Gallery -->
+  <div id="hero-gallery">
+    <h2>Escolha um Herói</h2>
+    <div class="hero-gallery" id="gallery-grid"></div>
+  </div>
+
+  <!-- Individual hero pages (injected by app.js) -->
+  <div id="hero-pages"></div>
+</main>
+
+<!-- Card modal -->
+<div id="modal-overlay">
+  <button id="modal-close" onclick="closeModal()">✕</button>
+  <div id="modal-card"></div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

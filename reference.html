@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gladiadores de Belathron — Referência</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">Gladiadores de <span>Belathron</span></div>
+  <nav>
+    <a href="index.html">Universo</a>
+    <a href="rules.html">Regras</a>
+    <a href="heroes.html">Heróis</a>
+    <a href="powers.html">Poderes</a>
+    <a href="equipment.html">Equipamentos</a>
+    <a href="fog.html">Neblina</a>
+    <a href="reference.html">Referência</a>
+  </nav>
+</header>
+
+<main class="section active">
+  <h2>Referência Rápida</h2>
+
+  <h3>Progressão</h3>
+  <table>
+    <tr><th>Nível</th><th>XP necessário</th><th>PP acumulado</th><th>Habilidades</th><th>Poderes máx.</th></tr>
+    <tr><td>1</td><td>0</td><td>0</td><td>Padrão ×3 + 1 Hab.</td><td>—</td></tr>
+    <tr><td>2</td><td>1</td><td>1</td><td>+1 Hab.</td><td>1</td></tr>
+    <tr><td>3</td><td>3</td><td>2</td><td>+1 Hab.</td><td>1–2</td></tr>
+    <tr><td>4</td><td>6</td><td>3</td><td>+1 Hab.</td><td>2</td></tr>
+    <tr><td>5</td><td>9</td><td>4</td><td>+1 Hab.</td><td>2–3</td></tr>
+  </table>
+
+  <h3>Recompensas de Abate</h3>
+  <table>
+    <tr><th>Evento</th><th>Mícrons</th><th>XP</th><th>Para quem</th></tr>
+    <tr><td>Matar herói Nível 1–2</td><td>+2 (golpe final)</td><td>+1</td><td>Time adversário</td></tr>
+    <tr><td>Matar herói Nível 3–4</td><td>+2 (golpe final)</td><td>+1</td><td>Time adversário</td></tr>
+    <tr><td>Matar herói Nível 5</td><td>+2 (golpe final)</td><td>+1</td><td>Time adversário</td></tr>
+    <tr><td>Destruir torre</td><td>—</td><td>+1</td><td>Time atacante</td></tr>
+    <tr><td>Matar Tatu (Groundhog)</td><td>+2</td><td>—</td><td>Participantes</td></tr>
+    <tr><td>Matar Varuss</td><td>+3</td><td>+1</td><td>Participantes / time</td></tr>
+  </table>
+
+  <h3>Tempo de Renascimento</h3>
+  <table>
+    <tr><th>Nível do time adversário</th><th>Turnos até renascer</th></tr>
+    <tr><td>1–2</td><td>0 (imediato)</td></tr>
+    <tr><td>3–4</td><td>1 turno</td></tr>
+    <tr><td>5</td><td>2 turnos</td></tr>
+  </table>
+
+  <h3>Estrutura de Turno (resumo)</h3>
+  <div class="rb">
+    <ol>
+      <li><strong>Fase 1 — Inicializar:</strong> Revele carta do Baralho de Turno; execute efeito.</li>
+      <li><strong>Fase 2 — Ações:</strong> Cada jogador joga 1 carta (em ordem horária). Pode mover antes ou depois.</li>
+      <li><strong>Fase 3 — IA:</strong> Bots avançam/atacam; torres atacam. Inicie novo turno.</li>
+    </ol>
+    <p style="margin-top:10px"><strong>Descarte qualquer carta para:</strong> mover 2 áreas · passar o turno · teleportar à base (HP total) · teleportar a torre aliada ativa (se na base).</p>
+  </div>
+
+  <h3>Combate — Dados e Dano</h3>
+  <div class="rb">
+    <table>
+      <tr><th>Dado</th><th>Faces</th></tr>
+      <tr><td>Ataque (cinza)</td><td>0, 1, 1, 1, 1, 2</td></tr>
+      <tr><td>Defesa (preto)</td><td>0, 0, 1, 1, 1, 2</td></tr>
+    </table>
+    <p style="margin-top:10px"><strong>Dano = Total de Ataque − Total de Defesa</strong> (mínimo 0). Máximo 6 dados por rolagem.</p>
+    <p>Torres, Bots e Núcleo não rolam dados de defesa.</p>
+    <p><strong>Modificadores de crítico:</strong> (3x) · (4x) · (5x) — efeito extra se total de ataque ≥ esse número.</p>
+  </div>
+
+  <h3>Mapa — Resumo</h3>
+  <div class="rb">
+    <table>
+      <tr><th>Zona</th><th>Regra especial</th></tr>
+      <tr><td>Base</td><td>Inimigos não podem entrar. Heróis restauram HP total ao estar aqui.</td></tr>
+      <tr><td>Trilha Principal</td><td>Bots avançam por aqui em direção à base inimiga.</td></tr>
+      <tr><td>Mezaninos</td><td>Áreas centrais com criaturas selvagens. Espinhos Metálicos dão +1 MOV aqui.</td></tr>
+      <tr><td>Refúgio</td><td>Entrar/sair custa 1 MOV. Só ataca/é atacado por quem está no mesmo refúgio.</td></tr>
+    </table>
+  </div>
+
+  <h3>Torres e Núcleo</h3>
+  <div class="rb">
+    <table>
+      <tr><th>Estrutura</th><th>HP</th><th>Condição para atacar</th></tr>
+      <tr><td>Torre central (×2 por time)</td><td>4</td><td>Livre (sempre atacável)</td></tr>
+      <tr><td>Torre próxima à base (×2 por time)</td><td>6</td><td>Torre de 4 HP da mesma trilha destruída</td></tr>
+      <tr><td>Núcleo</td><td>8</td><td>1 torre de 4 HP + 1 torre de 6 HP destruídas</td></tr>
+    </table>
+    <p style="margin-top:8px">Torres atacam por <strong>2 de dano</strong> ao herói com mais HP na área. Destroem 1 bot inimigo automaticamente.</p>
+  </div>
+
+  <h3>Criaturas Selvagens</h3>
+  <div class="rb">
+    <table>
+      <tr><th>Criatura</th><th>HP</th><th>Dano</th><th>Recompensa</th></tr>
+      <tr><td>Tatu (Groundhog)</td><td>6</td><td>1</td><td>+2 mícrons (participantes)</td></tr>
+      <tr><td>Varuss</td><td>8</td><td>2</td><td>+3 mícrons (participantes) · +1 XP (time)</td></tr>
+    </table>
+    <p style="margin-top:8px">Para matar: o dano do ataque deve ser ≥ HP atual em um único ataque. O herói atacante sempre recebe o dano da criatura, mesmo ao derrotá-la. Renascem nos Turnos 8 e 20.</p>
+  </div>
+
+  <h3>Preços de Equipamento</h3>
+  <table>
+    <tr><th>Tier</th><th>Custo</th><th>Upgrade (com tier anterior)</th></tr>
+    <tr><td>Tier 1</td><td>2 mícrons</td><td>—</td></tr>
+    <tr><td>Tier 2</td><td>5 mícrons</td><td>3 mícrons (vender T1 + diferença)</td></tr>
+    <tr><td>Tier 3</td><td>9 mícrons</td><td>4 mícrons (vender T2 + diferença)</td></tr>
+  </table>
+
+  <h3>Comparativo de Heróis</h3>
+  <table id="hero-stats-table">
+    <tr>
+      <th>Herói</th><th>Papel</th><th>Vida</th><th>Físico</th><th>Armadura</th><th>Magia</th><th>Resistência</th>
+    </tr>
+    <tr><td>HERCO</td>     <td><span class="role-badge role-tank">Tanque</span></td>      <td>9</td><td>2</td><td>3</td><td>0</td><td>1</td></tr>
+    <tr><td>LY'S</td>      <td><span class="role-badge role-assassin">Assassina</span></td><td>8</td><td>2</td><td>1</td><td>2</td><td>2</td></tr>
+    <tr><td>NEPHER</td>    <td><span class="role-badge role-carry">Carry</span></td>       <td>7</td><td>3</td><td>1</td><td>1</td><td>1</td></tr>
+    <tr><td>PHIRA</td>     <td><span class="role-badge role-mage">Mago</span></td>         <td>7</td><td>0</td><td>1</td><td>3</td><td>2</td></tr>
+    <tr><td>TRAPSTER</td>  <td><span class="role-badge role-specialist">Especialista</span></td><td>7</td><td>0</td><td>2</td><td>3</td><td>1</td></tr>
+    <tr><td>BEAST</td>     <td><span class="role-badge role-bruiser">Bruiser</span></td>   <td>10</td><td>3</td><td>1</td><td>0</td><td>1</td></tr>
+    <tr><td>MELY</td>      <td><span class="role-badge role-support">Suporte</span></td>   <td>8</td><td>2</td><td>2</td><td>2</td><td>2</td></tr>
+    <tr><td>DOWSHER</td>   <td><span class="role-badge role-dark">Mago Sombrio</span></td><td>7</td><td>0</td><td>1</td><td>3</td><td>1</td></tr>
+  </table>
+
+  <h3>Condições de Status</h3>
+  <div class="rb">
+    <table>
+      <tr><th>Status</th><th>Efeito</th><th>Duração padrão</th></tr>
+      <tr><td>Paralisia</td><td>Não pode mover no próximo turno. Pode ainda jogar cartas.</td><td>1 turno</td></tr>
+      <tr><td>Slow (−1 MOV)</td><td>Perde 1 de movimento por turno afetado.</td><td>Indicado na carta</td></tr>
+      <tr><td>Queima de Mana</td><td>Descarta 1 carta aleatória da mão.</td><td>Imediato</td></tr>
+      <tr><td>Empurrão</td><td>Move X áreas para longe involuntariamente. Não conta como movimento próprio.</td><td>Imediato</td></tr>
+      <tr><td>Atração</td><td>Move X áreas em direção à fonte involuntariamente.</td><td>Imediato</td></tr>
+      <tr><td>Buff de Armadura</td><td>Reduz dano físico recebido pelo valor de Armadura (mínimo 0 de dano).</td><td>Indicado na fonte</td></tr>
+      <tr><td>Buff de Resistência</td><td>Reduz dano mágico recebido pelo valor de Resistência (mínimo 0 de dano).</td><td>Indicado na fonte</td></tr>
+    </table>
+  </div>
+
+  <h3>IA — Resumo de Comportamento</h3>
+  <div class="rb">
+    <h4>Bots (ordem de prioridade)</h4>
+    <ol>
+      <li>Se na mesma área que inimigos: bot vs. bot → um de cada é destruído; bot vs. torre → 1 dano cada; bot vs. herói → 1 dano dividido entre heróis presentes.</li>
+      <li>Se torre aliada tem inimigos adjacentes: torre executa ataque.</li>
+      <li>Se sem inimigos: move 1 área pelo caminho definido em direção à base inimiga.</li>
+    </ol>
+    <h4>Torres (ordem de prioridade)</h4>
+    <ol>
+      <li>Destrói 1 bot inimigo na área.</li>
+      <li>Ataca o herói com mais HP por 2 de dano.</li>
+    </ol>
+  </div>
+
+  <h3>Condições de Vitória</h3>
+  <div class="rb">
+    <ul>
+      <li><strong>Destruição do Núcleo:</strong> O time adversário perde imediatamente.</li>
+      <li><strong>Fim do Baralho de Turno:</strong> Time com mais XP vence. Empate: mais mícrons + valor total de equipamentos equipados.</li>
+    </ul>
+  </div>
+
+  <h3>Regras Opcionais</h3>
+  <div class="rb">
+    <ol>
+      <li><strong>Item Inicial:</strong> Cada herói começa com 1 item Tier 1 à escolha.</li>
+      <li><strong>Veto de Herói:</strong> Após cada escolha de herói, o adversário pode vetar 1 herói restante.</li>
+      <li><strong>IA com Dados:</strong> Torres, bots e criaturas rolam dados em vez de dano fixo.</li>
+      <li><strong>Compra de Volta:</strong> Pague 3 mícrons por turno inativo para reviver imediatamente.</li>
+      <li><strong>Modo 2 Jogadores:</strong> Cada jogador controla 2 heróis, alternando turnos.</li>
+    </ol>
+  </div>
+</main>
+
+<script>
+  document.querySelectorAll('nav a').forEach(a => {
+    if (a.getAttribute('href') === 'reference.html') a.classList.add('active');
+  });
+</script>
+</body>
+</html>

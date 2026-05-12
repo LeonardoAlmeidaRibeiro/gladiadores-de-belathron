@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gladiadores de Belathron — Universo</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">Gladiadores de <span>Belathron</span></div>
+  <nav>
+    <a href="index.html">Universo</a>
+    <a href="rules.html">Regras</a>
+    <a href="heroes.html">Heróis</a>
+    <a href="powers.html">Poderes</a>
+    <a href="equipment.html">Equipamentos</a>
+    <a href="fog.html">Neblina</a>
+    <a href="reference.html">Referência</a>
+  </nav>
+</header>
+
+<main class="section active">
+  <h2>O Universo de Belathron</h2>
+
+  <div class="rb">
+    <h4>O Primeiro Contato — 2167</h4>
+    <p>Em 2167, a humanidade fez contato com civilizações alienígenas e foi integrada à <strong>Inteligência Mater</strong> — a rede galáctica que une todas as espécies inteligentes do cosmos. A descoberta de raças diversas e tecnologias inimagináveis transformou para sempre a Terra e seus habitantes.</p>
+    <p>As tensões entre a <strong>Federação das Nações Terrenas</strong> e os <strong>Dissidentes Gaia</strong> escalaram para uma guerra espacial. Para evitar conflitos que prejudicassem o equilíbrio galáctico, uma solução foi oferecida: <em>a Arena de Belathron</em>.</p>
+  </div>
+
+  <div class="rb">
+    <h4>A Arena de Belathron — Setor 8901, Galáxia Silfrax-IV</h4>
+    <p>A Arena de Belathron é o palco onde civilizações de todo o cosmos enviam seus campeões para resolver disputas através do combate gladiatorial. Vencer na arena é conquistar respeito, influência política e garantia de sobrevivência na ordem galáctica. A derrota tem consequências reais: tratados, territórios, recursos.</p>
+  </div>
+
+  <div class="lore-grid">
+    <div class="lore-card fed">
+      <h3>Federação das Nações Terrenas</h3>
+      <p>Facção industrializada, orientada à tecnologia e ao progresso militar. Acredita que a força tecnológica é o caminho para a prosperidade galáctica.</p>
+      <p><em>Campeões:</em> Nepher · Dowsher</p>
+    </div>
+    <div class="lore-card gaia">
+      <h3>Dissidência Gaia</h3>
+      <p>Colonistas que rejeitaram o industrialismo terreno, abraçando harmonia com a natureza e as energias primordiais do cosmos.</p>
+      <p><em>Campeões:</em> Phira · Mely</p>
+    </div>
+  </div>
+
+  <h3>Raças do Cosmos</h3>
+  <div class="lore-grid">
+    <div class="lore-card">
+      <h4>Galbaranianos</h4>
+      <p>Guerreiros de honra incomparáveis, fracos em política. A Arena é seu único caminho para influência galáctica. Cada cicatriz é uma história.</p>
+    </div>
+    <div class="lore-card">
+      <h4>Shvarai</h4>
+      <p>Metamorfos alienígenas que absorvem características físicas de outros seres. Espalhados pela galáxia, matriarcas garantem a proliferação da espécie.</p>
+    </div>
+    <div class="lore-card">
+      <h4>Altrals</h4>
+      <p>Habitam Altralax, planeta de calor extremo. Manipulam energias "Oyur" — forças primordiais distintas da ciência terrena. Veem o fogo como divindade.</p>
+    </div>
+    <div class="lore-card">
+      <h4>Arpos</h4>
+      <p>Bestas de combate de baixa inteligência, usadas como entretenimento pelos Héptos. Força bruta que supera adversários tecnologicamente superiores.</p>
+    </div>
+  </div>
+</main>
+
+<script>
+  // mark active nav link
+  document.querySelectorAll('nav a').forEach(a => {
+    if (a.getAttribute('href') === 'index.html') a.classList.add('active');
+  });
+</script>
+</body>
+</html>

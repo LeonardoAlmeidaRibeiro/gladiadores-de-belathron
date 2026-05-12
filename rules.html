@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gladiadores de Belathron — Regras</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">Gladiadores de <span>Belathron</span></div>
+  <nav>
+    <a href="index.html">Universo</a>
+    <a href="rules.html">Regras</a>
+    <a href="heroes.html">Heróis</a>
+    <a href="powers.html">Poderes</a>
+    <a href="equipment.html">Equipamentos</a>
+    <a href="fog.html">Neblina</a>
+    <a href="reference.html">Referência</a>
+  </nav>
+</header>
+
+<main class="section active">
+  <h2>Regras do Jogo</h2>
+
+  <h3>Preparação</h3>
+  <div class="rb"><ol>
+    <li>Forme dois times de 2–3 jogadores, sentados alternadamente</li>
+    <li>Posicione o tabuleiro com torres, núcleos e criaturas selvagens</li>
+    <li>Separe cartas de equipamento em baralhos Tier 1, 2 e 3; embaralhe cartas de Neblina</li>
+    <li>Monte o Baralho de Turno: cartas de evento aleatórias entre Início, 4, 8, 12, 16, 20, 24, Fim (29 cartas total)</li>
+    <li>Determine o jogador inicial (mais jovem ou maior rolagem em 3d6)</li>
+    <li>Cada jogador escolhe um herói com miniatura, baralho, marcadores e ficha (ordem horária)</li>
+    <li>Mão inicial: 3 Cartas Padrão + 1 Habilidade à escolha</li>
+    <li>Posicione heróis dentro de 5 áreas da base do time</li>
+  </ol></div>
+
+  <h3>Estrutura do Turno</h3>
+  <div class="rb">
+    <h4>Fase 1 — Inicializar</h4>
+    <p>Revele a carta do topo do Baralho de Turno e execute imediatamente. Efeitos duram até o próximo turno. Atualize marcadores de tempo.</p>
+  </div>
+  <div class="rb">
+    <h4>Fase 2 — Ações dos Jogadores</h4>
+    <p>Cada jogador (ordem horária) joga <strong>uma carta de ação</strong>, executa o efeito e descarta para o cooldown. Pode mover antes ou depois de usar a carta.</p>
+    <p><strong>Usos especiais (descarte qualquer turno):</strong></p>
+    <ul>
+      <li>Mover 2 áreas</li>
+      <li>Passar o turno</li>
+      <li>Teleportar à base (sem inimigos) restaurando HP total</li>
+      <li>Teleportar a torre aliada ativa (se estiver na base)</li>
+      <li>Se o requisito não puder ser cumprido, use como Padrão</li>
+    </ul>
+  </div>
+  <div class="rb">
+    <h4>Fase 3 — Fim do Turno</h4>
+    <p>Execute IA de bots e torres. Inicie novo turno se o jogo não acabou.</p>
+  </div>
+
+  <h3>Combate — Dados</h3>
+  <div class="rb">
+    <p><strong>Dado de Ataque (cinza):</strong> faces 0, 1, 1, 1, 1, 2</p>
+    <p><strong>Dado de Defesa (preto):</strong> faces 0, 0, 1, 1, 1, 2</p>
+    <p><strong>Dano = Total de Ataque − Total de Defesa</strong> (mínimo 0). Máximo 6 dados por rolagem.</p>
+    <p>Torres, Bots e Núcleo não rolam defesa.</p>
+    <p><strong>Modificadores:</strong> (3x) / (4x) / (5x) — efeito extra ativa se total de ataque ≥ esse número.</p>
+  </div>
+
+  <h3>Morte e Renascimento</h3>
+  <table>
+    <tr><th>Nível do Time</th><th>Turnos até Renascer</th><th>XP (time oponente)</th><th>Mícrons (golpe final)</th></tr>
+    <tr><td>1–2</td><td>0 (imediato)</td><td>+1 XP</td><td>+2 mícrons</td></tr>
+    <tr><td>3–4</td><td>1 turno</td><td>+1 XP</td><td>+2 mícrons</td></tr>
+    <tr><td>5</td><td>2 turnos</td><td>+1 XP</td><td>+2 mícrons</td></tr>
+  </table>
+
+  <h3>Cooldown</h3>
+  <div class="rb">
+    <p>Cartas usadas vão ao cooldown pessoal. Quando a mão esvazia, todo o cooldown retorna à mão.</p>
+    <p><strong>Cartas Passivas</strong> ficam sempre visíveis na ficha — nunca entram em cooldown.</p>
+  </div>
+
+  <h3>Mapa</h3>
+  <div class="rb"><ul>
+    <li><strong>Bases:</strong> Extremidades; inimigos não podem entrar. Heróis lá restauram HP total.</li>
+    <li><strong>Trilhas Principais:</strong> Duas rotas paralelas onde bots avançam em direção ao inimigo.</li>
+    <li><strong>Mezaninos:</strong> Áreas centrais elevadas com criaturas selvagens e refúgios.</li>
+    <li><strong>Refúgios:</strong> Heróis entram/saem com 1 de movimento. Só atacam/são atacados por quem estiver no mesmo refúgio.</li>
+  </ul></div>
+
+  <h3>Torres e Núcleo</h3>
+  <div class="rb"><ul>
+    <li>4 torres por time nas linhas de combate</li>
+    <li>Torres centrais: <strong>4 HP</strong></li>
+    <li>Torres próximas à base: <strong>6 HP</strong> (só atacáveis após torre de 4 HP da mesma trilha ser destruída)</li>
+    <li>Núcleo: <strong>8 HP</strong> (só atacável após 1 torre de 4 HP + 1 de 6 HP destruídas)</li>
+    <li>Time ganha 1 XP ao destruir cada torre</li>
+  </ul></div>
+
+  <h3>Criaturas Selvagens</h3>
+  <table>
+    <tr><th>Criatura</th><th>HP</th><th>Dano</th><th>Mícrons</th><th>XP</th></tr>
+    <tr><td>Tatu (Groundhog)</td><td>6</td><td>1</td><td>2 (participantes)</td><td>—</td></tr>
+    <tr><td>Varuss</td><td>8</td><td>2</td><td>3 (participantes)</td><td>+1 (time)</td></tr>
+  </table>
+  <div class="rb">
+    <p>Para matar: o dano do ataque deve ser ≥ HP atual da criatura em um único ataque. O herói atacante sempre recebe dano da criatura, mesmo ao derrotá-la. Renascem nos Turnos 8 e 20.</p>
+  </div>
+
+  <h3>Progressão de Nível</h3>
+  <table>
+    <tr><th>Nível</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr>
+    <tr><td>XP necessário</td><td>0</td><td>1</td><td>3</td><td>6</td><td>9</td></tr>
+    <tr><td>Nova carta</td><td>1 Hab.</td><td>+1 Hab.</td><td>+1 Hab.</td><td>+1 Hab.</td><td>+1 Hab.</td></tr>
+  </table>
+
+  <h3>IA — Bots e Torres</h3>
+  <div class="rb">
+    <h4>Bots (prioridade)</h4>
+    <ol>
+      <li>Se em área com inimigos: bot vs. bot → um de cada destruído; bot vs. torre → 1 dano cada; bot vs. herói → 1 dano dividido</li>
+      <li>Torre aliada com inimigos adjacentes: torre executa seu ataque</li>
+      <li>Sem inimigos: move 1 área rumo à base inimiga pelo caminho definido</li>
+    </ol>
+    <h4>Torres</h4>
+    <ol>
+      <li>Destrói 1 bot inimigo na área</li>
+      <li>Ataca herói com mais HP por 2 de dano</li>
+    </ol>
+  </div>
+
+  <h3>Condições de Vitória</h3>
+  <div class="rb"><ul>
+    <li>Núcleo adversário destruído → adversário perde imediatamente</li>
+    <li>Baralho de Turno termina → time com mais XP vence; empate: mais mícrons + valor de equipamentos</li>
+  </ul></div>
+
+  <h3>Regras Opcionais</h3>
+  <div class="rb"><ol>
+    <li><strong>Item Inicial:</strong> Cada herói começa com 1 item Tier 1 à escolha</li>
+    <li><strong>Veto de Herói:</strong> Após cada escolha, pode vetar 1 herói do adversário</li>
+    <li><strong>IA com Dados:</strong> Torres/Bots/Criaturas rolam dados em vez de dano fixo</li>
+    <li><strong>Compra de Volta:</strong> 3 mícrons por turno inativo para reviver imediatamente</li>
+    <li><strong>Modo 2 Jogadores:</strong> Cada jogador controla 2 heróis, alternando turnos</li>
+  </ol></div>
+</main>
+
+<script>
+  document.querySelectorAll('nav a').forEach(a => {
+    if (a.getAttribute('href') === 'rules.html') a.classList.add('active');
+  });
+</script>
+</body>
+</html>

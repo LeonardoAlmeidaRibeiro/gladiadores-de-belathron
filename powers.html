@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gladiadores de Belathron — Poderes</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">Gladiadores de <span>Belathron</span></div>
+  <nav>
+    <a href="index.html">Universo</a>
+    <a href="rules.html">Regras</a>
+    <a href="heroes.html">Heróis</a>
+    <a href="powers.html">Poderes</a>
+    <a href="equipment.html">Equipamentos</a>
+    <a href="fog.html">Neblina</a>
+    <a href="reference.html">Referência</a>
+  </nav>
+</header>
+
+<main class="section active">
+  <h2>Sistema de Poderes</h2>
+
+  <div class="rb">
+    <h4>Como Funciona</h4>
+    <ul>
+      <li>Ao subir de nível (2, 3, 4, 5) cada herói ganha <strong>1 Ponto de Poder (PP)</strong></li>
+      <li>Poderes custam 1 PP ou 2 PP para desbloquear</li>
+      <li>Cada herói pode ter no máximo <strong>3 Poderes</strong> simultaneamente</li>
+      <li>Poderes Ativos funcionam como cartas de ação adicionais (cooldown normal)</li>
+      <li>Poderes Passivos são permanentes na ficha do herói</li>
+      <li>Poderes são exclusivos — um herói não pode usar poderes de outro</li>
+    </ul>
+    <table style="margin-top:12px">
+      <tr><th>Nível</th><th>PP Acumulados</th><th>Poderes Máximos</th></tr>
+      <tr><td>1</td><td>0</td><td>—</td></tr>
+      <tr><td>2</td><td>1</td><td>1</td></tr>
+      <tr><td>3</td><td>2</td><td>1–2</td></tr>
+      <tr><td>4</td><td>3</td><td>2</td></tr>
+      <tr><td>5</td><td>4</td><td>2–3</td></tr>
+    </table>
+  </div>
+
+  <!-- Powers per hero (injected by app.js) -->
+  <div id="powers-all"></div>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

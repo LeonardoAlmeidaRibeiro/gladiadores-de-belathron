@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pdftotext \"C:\\\\Users\\\\leona\\\\OneDrive\\\\Desktop\\\\BELATHRON\\\\BELATHRON-ManualCompleto.pdf\" -)",
+      "Bash(pdftotext \"C:\\\\Users\\\\leona\\\\OneDrive\\\\Desktop\\\\BELATHRON\\\\BELATHRON-ManualCompleto.pdf\" /tmp/manual.txt)",
+      "Read(//tmp/**)",
+      "Bash(python3 *)",
+      "Bash(pdfinfo \"C:\\\\Users\\\\leona\\\\OneDrive\\\\Desktop\\\\BELATHRON\\\\gladiadores_de_belat_herois_alpha_sem_ilustra_18106.pdf\")"
+    ]
+  }
+}
