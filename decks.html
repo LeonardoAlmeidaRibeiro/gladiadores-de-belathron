@@ -1,85 +1,627 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gladiadores de Belathron &mdash; Decks</title>
-<link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gladiadores de Belathron &mdash; Decks</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
-<header>
-  <div class="logo">Gladiadores de <span>Belathron</span></div>
-  <nav>
-    <a href="index.html">Universo</a>
-    <a href="rules.html">Regras</a>
-    <a href="heroes.html">Her&oacute;is</a>
-    <a href="powers.html">Poderes</a>
-    <a href="decks.html" class="active">Decks</a>
-    <a href="equipment.html">Equipamentos</a>
-    <a href="fog.html">Neblina</a>
-    <a href="reference.html">Refer&ecirc;ncia</a>
-  </nav>
-</header>
+  <header>
+    <div class="logo">Gladiadores de <span>Belathron</span></div>
+    <nav>
+      <a href="index.html">Universo</a>
+      <a href="rules.html">Regras</a>
+      <a href="heroes.html">Her&oacute;is</a>
+      <a href="powers.html">Poderes</a>
+      <a href="decks.html" class="active">Decks</a>
+      <a href="equipment.html">Equipamentos</a>
+      <a href="fog.html">Neblina</a>
+      <a href="reference.html">Refer&ecirc;ncia</a>
+    </nav>
+  </header>
 
-<main class="section active">
-  <h2>Decks</h2>
+  <main class="section active">
+    <h2>Decks</h2>
 
-  <div class="rb">
-    <h4>Poderes Gerais</h4>
-    <p>
-      Use esta se&ccedil;&atilde;o para adicionar poderes que qualquer her&oacute;i pode comprar ou encontrar.
-      Para trocar o &iacute;cone do ataque, coloque a imagem na pasta do projeto e altere o atributo
-      <strong>src</strong> dentro do bloco <strong>general-power-icon</strong>.
-    </p>
-  </div>
-
-  <div class="deck-tools">
-    <div class="deck-note">
-      <strong>Modelo r&aacute;pido:</strong>
-      copie um card de poder geral e edite nome, tipo, custo, alcance, movimento, descri&ccedil;&atilde;o e imagem.
+    <div class="rb">
+      <h4>Poderes Gerais</h4>
+      <p>
+        Use esta se&ccedil;&atilde;o para adicionar poderes que qualquer her&oacute;i pode comprar ou encontrar.
+        Para trocar o &iacute;cone do ataque, coloque a imagem na pasta do projeto e altere o atributo
+        <strong>src</strong> dentro do bloco <strong>general-power-icon</strong>.
+      </p>
     </div>
-  </div>
 
-  <section class="general-powers-grid" aria-label="Poderes gerais">
-    <article class="general-power-card">
-      <div class="general-power-top">
-        <div class="general-power-icon">
-          <img src="tiro_certeiro.png" alt="&Iacute;cone do ataque Tiro Certeiro">
-        </div>
-        <div>
-          <div class="general-power-kicker">Poder geral</div>
-          <h3>Tiro Certeiro</h3>
-        </div>
+    <div class="deck-tools">
+      <div class="deck-note">
+        <strong>Modelo r&aacute;pido:</strong>
+        copie um card de poder geral e edite nome, tipo, custo, alcance, movimento, descri&ccedil;&atilde;o e imagem.
       </div>
-      <div class="general-power-meta">
-        <span>F&iacute;sico</span>
-        <span>Mov 1</span>
-        <span>Alc. 2</span>
-        <span>Custo 1 PP</span>
-      </div>
-      <p>1 ataque f&iacute;sico &agrave; dist&acirc;ncia. Se o ataque causar dano, compre 1 carta aleat&oacute;ria do cooldown.</p>
-    </article>
+    </div>
 
-    <article class="general-power-card">
-      <div class="general-power-top">
-        <div class="general-power-icon empty-icon">
-          <span>&Iacute;cone</span>
+    <section class="general-powers-grid" aria-label="Poderes gerais">
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/ataque_poderoso.png" alt="&Iacute;cone do ataque Ataque Poderoso">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>ATAQUE PODEROSO</h3>
+          </div>
         </div>
-        <div>
-          <div class="general-power-kicker">Poder geral</div>
-          <h3>Novo Poder</h3>
+        <div class="general-power-meta">
+          <span>+1 Ataque</span>
         </div>
-      </div>
-      <div class="general-power-meta">
-        <span>Tipo</span>
-        <span>Mov 0</span>
-        <span>Alc. 0</span>
-        <span>Custo 1 PP</span>
-      </div>
-      <p>Descreva aqui o efeito do poder geral. Para trazer o &iacute;cone do ataque, substitua o texto por <strong>&lt;img src="sua-imagem.png" alt="&Iacute;cone do ataque"&gt;</strong>.</p>
-    </article>
-  </section>
-</main>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/fechar-guarda.png" alt="&Iacute;cone do ataque Fechar Guarda">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>FECHAR GUARDA</h3>
+          </div>
+        </div>
+        <div class="general-power-meta"><span>+1 Defesa</span></div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/Maximizar_magia.png" alt="&Iacute;cone do ataque Maximizar Magia">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>MAXIMIZAR MAGIA</h3>
+          </div>
+        </div>
+        <div class="general-power-meta">
+          <span>+1 Magia</span>
+        </div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/Reforco-Psionico.png" alt="&Iacute;cone do ataque Reforço Psiónico">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>REFORÇO PSIONICO</h3>
+          </div>
+        </div>
+        <div class="general-power-meta">
+          <span>+1 Resistência</span>
+        </div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/impulso-celere.png" alt="&Iacute;cone do ataque Impulso Cére">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>IMPULSO CÉLERE</h3>
+          </div>
+        </div>
+        <div class="general-power-meta">
+          <span>+1 Velocidade</span>
+        </div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/contra-ataque.png" alt="&Iacute;cone do ataque Contra Ataque">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>CONTRA ATAQUE</h3>
+          </div>
+        </div>
+        <div class="general-power-meta">
+          <span>+1 Ataque</span>
+          <span>+1 Defesa</span>
+        </div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/ataque-energizado.png" alt="&Iacute;cone do ataque Ataque Energizado">
+          </div>
+
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>ATAQUE ENERGIZADO</h3>
+          </div>
+        </div>
+        <div class="general-power-meta">
+          <span>+1 Ataque</span>
+          <span>+1 Magia</span>
+        </div>
+      </article>
+
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/ataque-evasivo2.png" alt="&Iacute;cone do ataque Ataque Evasivo">
+          </div>
+
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>ATAQUE EVASIVO</h3>
+          </div>
+        </div>
+        <div class="general-power-meta">
+          <span>+1 Ataque</span>
+          <span>+1 Resistência</span>
+        </div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/golpe-surpresa.png" alt="&Iacute;cone do ataque Golpe Surpresa">
+          </div>
+
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>Golpe Surpresa</h3>
+          </div>
+        </div>
+        <div class="general-power-meta">
+          <span>+1 Ataque</span>
+          <span>+1 Velocidade</span>
+        </div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/acerto-magico.png" alt="&Iacute;cone do ataque Acerto Mágico">
+          </div>
+
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>ACERTO MAGICO</h3>
+          </div>
+        </div>
+        <div class="general-power-meta">
+          <span>+1 Magia</span>
+          <span>+1 Defesa</span>
+        </div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/potencializar-maxia.png" alt="&Iacute;cone do ataque Potencializar Mágia">
+          </div>
+
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>POTENCIALIZAR MÁGIA</h3>
+          </div>
+        </div>
+        <div class="general-power-meta">
+          <span>+1 Magia</span>
+          <span>+1 Resistência</span>
+        </div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/magia-acelerada.png" alt="&Iacute;cone do ataque Magia Acelerada">
+          </div>
+
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>Magia Acelerada</h3>
+          </div>
+        </div>
+        <div class="general-power-meta">
+          <span>+1 Magia</span>
+          <span>+1 Velocidade</span>
+        </div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/protecao-total.png" alt="&Iacute;cone do ataque Defesa Total">
+          </div>
+
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>DEFESA TOTAL</h3>
+          </div>
+        </div>
+        <div class="general-power-meta">
+          <span>+1 Defesa</span>
+          <span>+1 Resistência</span>
+        </div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/Reflexos Rápidos.png" alt="&Iacute;cone do ataque Reflexos R&aacute;pidos">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>REFLEXOS RÁPIDOS</h3>
+          </div>
+        </div>
+        <div class="general-power-meta">
+          <span>+1 DEFESA</span>
+          <span>+1 VELOCIDADE</span>
+        </div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/bloqueio-veloz.png" alt="bloqueio veloz">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>BLOQUEIO VELOZ</h3>
+          </div>
+        </div>
+        <div class="general-power-meta">
+          <span>+1 RESISTÊNCIA</span>
+          <span>+1 VELOCIDADE</span>
+        </div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/trauma.png" alt="trauma">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>TRAUMA</h3>
+          </div>
+        </div>
+        <div class="general-power-meta">
+          <span>Penalidade</span>
+          <p>Perde <strong> 1 </strong> ponto de vida e encerra a compra de cartas.</p>
+        </div>
+      </article>
+
+      <!-- <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/060fc7b134481fd9f5e2d7128b3f5dcb.jpg" alt="&Iacute;cone do ataque Poder Geral 01">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>PODER GERAL 01</h3>
+          </div>
+        </div>
+        <div class="general-power-meta"><span>Editar</span></div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/0b012ab052ed01895e8ff1ae90b53531.jpg" alt="&Iacute;cone do ataque Poder Geral 02">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>PODER GERAL 02</h3>
+          </div>
+        </div>
+        <div class="general-power-meta"><span>Editar</span></div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/1bab66d649efd6ed0572110a665ef641.jpg" alt="&Iacute;cone do ataque Poder Geral 03">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>PODER GERAL 03</h3>
+          </div>
+        </div>
+        <div class="general-power-meta"><span>Editar</span></div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/60830de3bc8fba2aa27db1b6e6189e4f.jpg" alt="&Iacute;cone do ataque Poder Geral 04">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>PODER GERAL 04</h3>
+          </div>
+        </div>
+        <div class="general-power-meta"><span>Editar</span></div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/666d74c6aab3e925adb4ae46b5a4d847.jpg" alt="&Iacute;cone do ataque Poder Geral 05">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>PODER GERAL 05</h3>
+          </div>
+        </div>
+        <div class="general-power-meta"><span>Editar</span></div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/91a24ec855c58f3bfab623089a0837ed.jpg" alt="&Iacute;cone do ataque Poder Geral 06">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>PODER GERAL 06</h3>
+          </div>
+        </div>
+        <div class="general-power-meta"><span>Editar</span></div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/9fbf472dc5d19e19160fc4d8251af8b8.jpg" alt="&Iacute;cone do ataque Poder Geral 07">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>PODER GERAL 07</h3>
+          </div>
+        </div>
+        <div class="general-power-meta"><span>Editar</span></div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/dae95c2d09361539683c66fa9e8b194a.jpg" alt="&Iacute;cone do ataque Poder Geral 08">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>PODER GERAL 08</h3>
+          </div>
+        </div>
+        <div class="general-power-meta"><span>Editar</span></div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/e57108c360713abd35aad575c1475cac.jpg" alt="&Iacute;cone do ataque Poder Geral 09">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>PODER GERAL 09</h3>
+          </div>
+        </div>
+        <div class="general-power-meta"><span>Editar</span></div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/ea238021538d42bbd16173afd6d8a614.jpg" alt="&Iacute;cone do ataque Poder Geral 10">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>PODER GERAL 10</h3>
+          </div>
+        </div>
+        <div class="general-power-meta"><span>Editar</span></div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/f7f555ae9a80bc3723de6d5c4eb704ca.jpg" alt="&Iacute;cone do ataque Poder Geral 11">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>PODER GERAL 11</h3>
+          </div>
+        </div>
+        <div class="general-power-meta"><span>Editar</span></div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/fcc73a6d0271dcd4105f92fdf421bfae.jpg" alt="&Iacute;cone do ataque Poder Geral 12">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>PODER GERAL 12</h3>
+          </div>
+        </div>
+        <div class="general-power-meta"><span>Editar</span></div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/2a44c343f8d0998ccb7576ca46f98527.jpg" alt="&Iacute;cone do ataque Poder Geral 13">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>PODER GERAL 13</h3>
+          </div>
+        </div>
+        <div class="general-power-meta"><span>Editar</span></div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/40d3d4071af67117ad8e7d39ebed1f56.jpg" alt="&Iacute;cone do ataque Poder Geral 14">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>PODER GERAL 14</h3>
+          </div>
+        </div>
+        <div class="general-power-meta"><span>Editar</span></div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/bba29850fda137b223422ab56f9ea3a6.jpg" alt="&Iacute;cone do ataque Poder Geral 15">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>PODER GERAL 15</h3>
+          </div>
+        </div>
+        <div class="general-power-meta"><span>Editar</span></div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/bcb917d4362a657e637f43267da0df27.jpg" alt="&Iacute;cone do ataque Poder Geral 16">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>PODER GERAL 16</h3>
+          </div>
+        </div>
+        <div class="general-power-meta"><span>Editar</span></div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/f764bceb2a402c8b5b27a4261cf7cf9c.jpg" alt="&Iacute;cone do ataque Poder Geral 17">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>PODER GERAL 17</h3>
+          </div>
+        </div>
+        <div class="general-power-meta"><span>Editar</span></div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="poderes/f870655379b700cb844028eadc68a914.jpg" alt="&Iacute;cone do ataque Poder Geral 18">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>PODER GERAL 18</h3>
+          </div>
+        </div>
+        <div class="general-power-meta"><span>Editar</span></div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="rifle.jpg" alt="&Iacute;cone do ataque Rifle">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>RIFLE</h3>
+          </div>
+        </div>
+        <div class="general-power-meta"><span>Editar</span></div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="tiro_certeiro.png" alt="&Iacute;cone do ataque Tiro Certeiro">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>TIRO CERTEIRO</h3>
+          </div>
+        </div>
+        <div class="general-power-meta"><span>Editar</span></div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="disparo_violento.png" alt="&Iacute;cone do ataque Disparo Violento">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>DISPARO VIOLENTO</h3>
+          </div>
+        </div>
+        <div class="general-power-meta"><span>Editar</span></div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="sniper.png" alt="&Iacute;cone do ataque Sniper">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>SNIPER</h3>
+          </div>
+        </div>
+        <div class="general-power-meta"><span>Editar</span></div>
+      </article>
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon">
+            <img src="mete_pe.png" alt="&Iacute;cone do ataque Mete P&eacute;">
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>METE P&Eacute;</h3>
+          </div>
+        </div>
+        <div class="general-power-meta"><span>Editar</span></div>
+      </article> -->
+
+      <article class="general-power-card">
+        <div class="general-power-top">
+          <div class="general-power-icon empty-icon">
+            <span>&Iacute;cone</span>
+          </div>
+          <div>
+            <div class="general-power-kicker">Poder geral</div>
+            <h3>Novo Poder</h3>
+          </div>
+        </div>
+        <div class="general-power-meta">
+          <span>Tipo</span>
+          <span>Mov 0</span>
+          <span>Alc. 0</span>
+          <span>Custo 1 PP</span>
+        </div>
+        <p>Descreva aqui o efeito do poder geral. Para trazer o &iacute;cone do ataque, substitua o texto por
+          <strong>&lt;img src="sua-imagem.png" alt="&Iacute;cone do ataque"&gt;</strong>.
+        </p>
+      </article>
+    </section>
+  </main>
 </body>
+
 </html>

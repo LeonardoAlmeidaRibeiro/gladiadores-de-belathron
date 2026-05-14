@@ -144,8 +144,9 @@ main:has(.hero-page:target) #hero-gallery { display: none; }
 
 /* Stats */
 .stats-grid {
-  display: grid; grid-template-columns: repeat(5, 1fr);
+  display: grid; grid-template-columns: repeat(6, 1fr);
   gap: 8px; margin: 16px 0;
+  overflow-x: auto;
 }
 .stat-box {
   background: var(--panel2); border-radius: 8px;
@@ -157,39 +158,63 @@ main:has(.hero-page:target) #hero-gallery { display: none; }
 .stat-bar-fill { height: 100%; border-radius: 2px; }
 
 /* ── Action Cards ───────────────────────────── */
-.cards-row { display: flex; gap: 14px; flex-wrap: wrap; margin: 16px 0; }
+.cards-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
+  margin: 16px 0;
+}
 
 .action-card {
-  width: 150px; min-height: 220px; border-radius: 10px;
+  min-height: 260px; border-radius: 10px;
   display: flex; flex-direction: column;
   position: relative;
-  transition: transform .25s, box-shadow .25s;
-  border: 2px solid; flex-shrink: 0; overflow: hidden;
+  transition: transform .2s, box-shadow .2s;
+  border: 1px solid; overflow: hidden;
 }
-.action-card:hover { transform: translateY(-10px) scale(1.03); box-shadow: 0 16px 40px rgba(0,0,0,.8); z-index: 10; }
+.action-card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,.6); z-index: 10; }
 
 .card-header {
-  padding: 7px 9px 5px; display: flex;
+  padding: 10px 14px 8px; display: flex;
   justify-content: space-between; align-items: center;
   border-bottom: 1px solid rgba(255,255,255,.1);
 }
-.card-type { font-size: .6rem; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; }
-.card-mov  { font-size: .65rem; font-weight: 700; padding: 2px 7px; border-radius: 20px; background: rgba(255,255,255,.1); }
+.card-type { font-size: .72rem; font-weight: 800; letter-spacing: .5px; text-transform: uppercase; }
+.card-mov  { font-size: .72rem; font-weight: 800; padding: 3px 10px; border-radius: 20px; background: rgba(255,255,255,.1); letter-spacing: .5px; }
 
 .card-art {
-  flex: 1; min-height: 60px;
+  height: 156px;
+  flex: 0 0 auto;
   display: flex; align-items: center; justify-content: center;
   position: relative; overflow: hidden;
 }
-.card-art-icon { font-size: 2rem; opacity: .7; z-index: 1; position: relative; }
-.card-art-icon img { max-width: 100%; max-height: 100%; width: auto; height: auto; display: block; }
-.card-art::after { content: ''; position: absolute; inset: 0; background: rgba(0,0,0,.25); }
+.card-art-icon {
+  width: 144px;
+  height: 144px;
+  border-radius: 50%;
+  border: 1px solid #344761;
+  background: linear-gradient(135deg, #182438, #0d1422);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  overflow: hidden;
+  z-index: 1;
+  position: relative;
+}
+.card-art-icon img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+}
+.card-art::after { content: ''; position: absolute; inset: 0; background: rgba(0,0,0,.2); }
 
-.card-body   { padding: 8px 9px; }
-.card-name   { font-size: .82rem; font-weight: 800; letter-spacing: .5px; margin-bottom: 5px; color: #fff; line-height: 1.3; }
-.card-desc   { font-size: .68rem; color: rgba(255,255,255,.75); line-height: 1.5; }
-.card-footer { padding: 5px 9px 7px; border-top: 1px solid rgba(255,255,255,.1); display: flex; gap: 4px; flex-wrap: wrap; }
-.card-tag    { font-size: .6rem; padding: 2px 6px; border-radius: 20px; font-weight: 700; text-transform: uppercase; letter-spacing: .3px; background: rgba(255,255,255,.12); color: rgba(255,255,255,.8); }
+.card-body   { padding: 12px 14px; flex: 1; }
+.card-name   { font-size: .95rem; font-weight: 800; letter-spacing: .5px; margin-bottom: 6px; color: #fff; line-height: 1.3; }
+.card-desc   { font-size: .8rem; color: rgba(255,255,255,.75); line-height: 1.6; }
+.card-footer { padding: 0 14px 12px; display: flex; gap: 6px; flex-wrap: wrap; }
+.card-tag    { font-size: .65rem; padding: 2px 8px; border-radius: 20px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; background: rgba(255,255,255,.12); color: rgba(255,255,255,.8); }
 
 /* Card color themes */
 .card-standard { border-color: #4a5568; background: linear-gradient(160deg, #1e2535, #141b28); }
@@ -311,18 +336,19 @@ main:has(.hero-page:target) #hero-gallery { display: none; }
   transform: translateY(-3px);
 }
 .general-power-top {
-  display: grid;
-  grid-template-columns: 72px 1fr;
-  gap: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
   align-items: center;
   margin-bottom: 12px;
+  text-align: center;
 }
 .general-power-icon {
-  width: 72px;
-  height: 72px;
+  width: 144px;
+  height: 144px;
   background: linear-gradient(135deg, #182438, #0d1422);
   border: 1px solid #344761;
-  border-radius: 8px;
+  border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -331,7 +357,7 @@ main:has(.hero-page:target) #hero-gallery { display: none; }
 .general-power-icon img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
 }
 .general-power-icon.empty-icon {
   border-style: dashed;
@@ -359,6 +385,7 @@ main:has(.hero-page:target) #hero-gallery { display: none; }
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
+  justify-content: center;
   margin-bottom: 10px;
 }
 .general-power-meta span {
@@ -397,11 +424,14 @@ main:has(.hero-page:target) #hero-gallery { display: none; }
   .hero-banner-content { padding: 20px 18px 20px; }
   .hero-body           { grid-template-columns: 1fr; }
   .lore-grid           { grid-template-columns: 1fr; }
-  .stats-grid          { grid-template-columns: repeat(3, 1fr); }
+  .stats-grid          { grid-template-columns: repeat(6, minmax(72px, 1fr)); }
   .logo                { font-size: 1.3rem; letter-spacing: 3px; }
   nav a                { padding: 7px 10px; font-size: .76rem; }
 }
 @media (max-width: 480px) {
-  .cards-row   { gap: 10px; }
-  .action-card { width: 130px; min-height: 190px; }
+  .cards-row   { gap: 10px; grid-template-columns: 1fr; }
+  .action-card { min-height: 240px; }
+  .card-art { height: 124px; }
+  .card-art-icon { width: 112px; height: 112px; }
+  .general-power-icon { width: 112px; height: 112px; }
 }
